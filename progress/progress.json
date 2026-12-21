@@ -1,17 +1,226 @@
 {
  "version": 1,
- "attempts": {},
- "read": {},
- "updatedAt": "2026-12-21T08:14:17.909Z",
+ "attempts": {
+  "w00d0": [
+   {
+    "ts": "2026-12-21T08:19:11.980Z",
+    "lesson": "w00d0",
+    "week": 0,
+    "region": "Welcome",
+    "score": 3,
+    "total": 10,
+    "passed": false,
+    "byLO": {
+     "LO1": [
+      2,
+      6
+     ],
+     "LO2": [
+      0,
+      3
+     ],
+     "LO3": [
+      1,
+      1
+     ]
+    },
+    "results": [
+     {
+      "qid": "q1",
+      "lo": "LO1",
+      "concept": "Bab-el-Mandeb location",
+      "chosen": 0,
+      "correct": false
+     },
+     {
+      "qid": "q2",
+      "lo": "LO2",
+      "concept": "Ukraine's neighbours",
+      "chosen": 1,
+      "correct": false
+     },
+     {
+      "qid": "q3",
+      "lo": "LO1",
+      "concept": "Panama Canal water dependency",
+      "chosen": 0,
+      "correct": false
+     },
+     {
+      "qid": "q4",
+      "lo": "LO1",
+      "concept": "Lithium triangle",
+      "chosen": 3,
+      "correct": false
+     },
+     {
+      "qid": "q5",
+      "lo": "LO1",
+      "concept": "DRC cobalt dominance",
+      "chosen": 1,
+      "correct": true
+     },
+     {
+      "qid": "q6",
+      "lo": "LO1",
+      "concept": "Strait of Malacca location",
+      "chosen": 1,
+      "correct": true
+     },
+     {
+      "qid": "q7",
+      "lo": "LO2",
+      "concept": "Kazakhstan capital",
+      "chosen": 2,
+      "correct": false
+     },
+     {
+      "qid": "q8",
+      "lo": "LO2",
+      "concept": "Taiwan Strait geography",
+      "chosen": 0,
+      "correct": false
+     },
+     {
+      "qid": "q9",
+      "lo": "LO3",
+      "concept": "Indus Waters Treaty",
+      "chosen": 1,
+      "correct": true
+     },
+     {
+      "qid": "q10",
+      "lo": "LO1",
+      "concept": "Strait of Hormuz location",
+      "chosen": 2,
+      "correct": false
+     }
+    ],
+    "order": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "read": {
+  "w00d0": "2026-12-21T08:15:29.734Z"
+ },
+ "updatedAt": "2026-12-21T08:19:12.277Z",
  "summary": {
-  "score": 0,
-  "total": 0,
-  "avg": null,
+  "score": 3,
+  "total": 10,
+  "avg": 0.3,
   "passed": 0,
-  "attempted": 0,
-  "byLO": {},
-  "byWeek": {},
-  "weak": [],
+  "attempted": 1,
+  "byLO": {
+   "LO1": [
+    2,
+    6
+   ],
+   "LO2": [
+    0,
+    3
+   ],
+   "LO3": [
+    1,
+    1
+   ]
+  },
+  "byWeek": {
+   "0": [
+    3,
+    10
+   ]
+  },
+  "weak": [
+   {
+    "concept": "Bab-el-Mandeb location",
+    "misses": 1
+   },
+   {
+    "concept": "Ukraine's neighbours",
+    "misses": 1
+   },
+   {
+    "concept": "Panama Canal water dependency",
+    "misses": 1
+   },
+   {
+    "concept": "Lithium triangle",
+    "misses": 1
+   },
+   {
+    "concept": "Kazakhstan capital",
+    "misses": 1
+   },
+   {
+    "concept": "Taiwan Strait geography",
+    "misses": 1
+   },
+   {
+    "concept": "Strait of Hormuz location",
+    "misses": 1
+   }
+  ],
   "released": 1,
   "catchup": [
    "w00d0"
