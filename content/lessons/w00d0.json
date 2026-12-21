@@ -1,0 +1,234 @@
+{
+ "id": "w00d0",
+ "kind": "baseline",
+ "week": 0,
+ "title": "Welcome & baseline quiz",
+ "region": "Welcome",
+ "intro": "<p>Welcome, Tanmay. Over the next 18 weeks you'll go region by region from general awareness to a confident, map-literate grasp of world geography and geopolitics, with a supply-chain lens: chokepoints, semiconductors, critical minerals and energy.</p>\n<h3>How it works</h3>\n<ul><li><b>5 lessons a week</b>, emailed Tue, Wed, Fri, Sat and Sun (never Mon or Thu). Each email links here.</li>\n<li><b>Tue</b> LO1 physical geography · <b>Wed</b> LO2 political map · <b>Fri</b> LO3 history and drivers · <b>Sat</b> LO3 current flashpoint · <b>Sun</b> section quiz (15–20 Qs) and recap.</li>\n<li>Every lesson ends with a quiz graded right here. <b>70% is a pass.</b> You can retake any quiz as often as you like; your best score counts, and every attempt is logged.</li>\n<li>Missed a day? It stays in <b>Catch up</b> on the home page until you pass it.</li>\n<li>Questions you miss become <b>weak concepts</b>, which come back as review questions in later lessons. If you score under 70% on an LO in a Sunday quiz, the next Tuesday opens with a 5-minute catch-up.</li>\n<li>Turn on <a href=\"#/settings\">Sync</a> once so your scores follow you across devices and your daily emails can adapt to them.</li></ul>\n<h3>Course map</h3><ol style=\"padding-left:1.2em;list-style:none\"><li><b>Wk 1</b> · Foundations: maps, chokepoints & institutions <span class='muted'>(12-22 → 12-27)</span></li><li><b>Wk 2</b> · North America <span class='muted'>(12-29 → 01-03)</span></li><li><b>Wk 3</b> · Central America & the Caribbean <span class='muted'>(01-05 → 01-10)</span></li><li><b>Wk 4</b> · South America <span class='muted'>(01-12 → 01-17)</span></li><li><b>Wk 5</b> · Western Europe & the EU <span class='muted'>(01-19 → 01-24)</span></li><li><b>Wk 6</b> · Central & Eastern Europe, the Baltics, the Balkans <span class='muted'>(01-26 → 01-31)</span></li><li><b>Wk 7</b> · Russia, Ukraine, Belarus, the Caucasus <span class='muted'>(02-02 → 02-07)</span></li><li><b>Wk 8</b> · Middle East: the Levant, Turkey, Iran <span class='muted'>(02-09 → 02-14)</span></li><li><b>Wk 9</b> · Arabian Peninsula & the Gulf <span class='muted'>(02-16 → 02-21)</span></li><li><b>Wk 10</b> · North Africa & the Sahel <span class='muted'>(02-23 → 02-28)</span></li><li><b>Wk 11</b> · West & Central Africa <span class='muted'>(03-02 → 03-07)</span></li><li><b>Wk 12</b> · East Africa, the Horn & Southern Africa <span class='muted'>(03-09 → 03-14)</span></li><li><b>Wk 13</b> · Central Asia & Afghanistan <span class='muted'>(03-16 → 03-21)</span></li><li><b>Wk 14</b> · South Asia <span class='muted'>(03-23 → 03-28)</span></li><li><b>Wk 15</b> · China, Taiwan, Mongolia <span class='muted'>(03-30 → 04-04)</span></li><li><b>Wk 16</b> · Japan & the Korean Peninsula <span class='muted'>(04-06 → 04-11)</span></li><li><b>Wk 17</b> · Southeast Asia & the South China Sea <span class='muted'>(04-13 → 04-18)</span></li><li><b>Wk 18</b> · Oceania, the Pacific, the Arctic & Antarctica + Global capstone <span class='muted'>(04-20 → 04-25)</span></li></ol>\n<p>After Week 18 you get a full report card and the option of a faster, deeper Round 2.</p>\n<h3>Today: baseline quiz</h3><p>10 questions, one from each corner of the course, to calibrate difficulty. Don't look anything up; a low score is useful information. The map below shows the chokepoints that come up again and again.</p>",
+ "map": {
+  "center": [
+   20,
+   40
+  ],
+  "zoom": 2,
+  "markers": [
+   {
+    "name": "Strait of Hormuz",
+    "lat": 26.57,
+    "lng": 56.25,
+    "note": "Iran–Oman. About a fifth of world oil."
+   },
+   {
+    "name": "Bab-el-Mandeb",
+    "lat": 12.58,
+    "lng": 43.33,
+    "note": "Yemen–Djibouti. Red Sea gateway to Suez."
+   },
+   {
+    "name": "Suez Canal",
+    "lat": 30.6,
+    "lng": 32.33,
+    "note": "Egypt. Links the Mediterranean and Red Sea."
+   },
+   {
+    "name": "Strait of Malacca",
+    "lat": 2.5,
+    "lng": 101.3,
+    "note": "Malaysia–Sumatra. Indian Ocean ↔ South China Sea."
+   },
+   {
+    "name": "Taiwan Strait",
+    "lat": 24.4,
+    "lng": 119.6,
+    "note": "Taiwan–Fujian. Heart of chip geopolitics."
+   },
+   {
+    "name": "Panama Canal",
+    "lat": 9.1,
+    "lng": -79.7,
+    "note": "Atlantic ↔ Pacific. Fed by Gatun Lake."
+   },
+   {
+    "name": "Bosporus",
+    "lat": 41.12,
+    "lng": 29.07,
+    "note": "Türkiye. Black Sea ↔ Mediterranean."
+   },
+   {
+    "name": "Strait of Gibraltar",
+    "lat": 35.97,
+    "lng": -5.5,
+    "note": "Spain–Morocco. Atlantic ↔ Mediterranean."
+   }
+  ]
+ },
+ "readMore": [
+  {
+   "title": "World Oil Transit Chokepoints",
+   "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+   "source": "US EIA"
+  },
+  {
+   "title": "Global Conflict Tracker",
+   "url": "https://www.cfr.org/global-conflict-tracker",
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "title": "CrisisWatch: monthly conflict tracker",
+   "url": "https://www.crisisgroup.org/crisiswatch",
+   "source": "International Crisis Group"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which strait connects the Red Sea to the Gulf of Aden?",
+   "options": [
+    "Strait of Hormuz",
+    "Bab-el-Mandeb",
+    "Strait of Malacca",
+    "Bosporus"
+   ],
+   "answer": 1,
+   "explanation": "Bab-el-Mandeb sits between Yemen and Djibouti/Eritrea. It is the southern gate to the Suez Canal route, which is why Houthi attacks there since late 2023 rerouted shipping around Africa.",
+   "lo": "LO1",
+   "concept": "Bab-el-Mandeb location",
+   "tag": "Foundations · map"
+  },
+  {
+   "id": "q2",
+   "q": "Which of these countries does NOT share a border with Ukraine?",
+   "options": [
+    "Poland",
+    "Moldova",
+    "Lithuania",
+    "Slovakia"
+   ],
+   "answer": 2,
+   "explanation": "Ukraine borders Russia, Belarus, Poland, Slovakia, Hungary, Romania and Moldova. Lithuania is separated from Ukraine by Belarus.",
+   "lo": "LO2",
+   "concept": "Ukraine's neighbours",
+   "tag": "Europe · map"
+  },
+  {
+   "id": "q3",
+   "q": "The Panama Canal's locks depend on fresh water from which lake, whose 2023–24 drought forced transit cuts?",
+   "options": [
+    "Lake Nicaragua",
+    "Gatun Lake",
+    "Lake Titicaca",
+    "Lake Maracaibo"
+   ],
+   "answer": 1,
+   "explanation": "Each ship transit drains millions of litres from Gatun Lake. A drought lowered it in 2023–24 and the canal authority cut daily transits.",
+   "lo": "LO1",
+   "concept": "Panama Canal water dependency",
+   "tag": "Central America"
+  },
+  {
+   "id": "q4",
+   "q": "The 'lithium triangle' that holds over half of the world's known lithium resources is made up of which three countries?",
+   "options": [
+    "Peru, Bolivia, Ecuador",
+    "Argentina, Bolivia, Chile",
+    "Brazil, Paraguay, Uruguay",
+    "Chile, Peru, Colombia"
+   ],
+   "answer": 1,
+   "explanation": "The salt flats (salares) of Argentina, Bolivia and Chile meet in the high Andes. Chile and Argentina are major producers; Bolivia has huge resources but little output.",
+   "lo": "LO1",
+   "concept": "Lithium triangle",
+   "tag": "South America"
+  },
+  {
+   "id": "q5",
+   "q": "Which country mines roughly 70% of the world's cobalt, a key battery metal?",
+   "options": [
+    "Zambia",
+    "Democratic Republic of the Congo",
+    "South Africa",
+    "Australia"
+   ],
+   "answer": 1,
+   "explanation": "The DRC's Katanga copper–cobalt belt dominates world supply, and most of it is refined in China. That concentration is a classic supply-chain risk.",
+   "lo": "LO1",
+   "concept": "DRC cobalt dominance",
+   "tag": "Africa · minerals"
+  },
+  {
+   "id": "q6",
+   "q": "The Strait of Malacca runs between which two landmasses?",
+   "options": [
+    "Taiwan and Luzon",
+    "The Malay Peninsula and Sumatra",
+    "Java and Borneo",
+    "Sri Lanka and India"
+   ],
+   "answer": 1,
+   "explanation": "Malacca links the Indian Ocean to the South China Sea between Malaysia/Singapore and Indonesia's Sumatra. It carries a large share of East Asia's oil imports.",
+   "lo": "LO1",
+   "concept": "Strait of Malacca location",
+   "tag": "Southeast Asia · map"
+  },
+  {
+   "id": "q7",
+   "q": "What is the capital of Kazakhstan?",
+   "options": [
+    "Almaty",
+    "Astana",
+    "Tashkent",
+    "Bishkek"
+   ],
+   "answer": 1,
+   "explanation": "Astana became the capital in 1997 (from Almaty). It was renamed Nur-Sultan in 2019 and changed back to Astana in 2022. Tashkent and Bishkek are the capitals of Uzbekistan and Kyrgyzstan.",
+   "lo": "LO2",
+   "concept": "Kazakhstan capital",
+   "tag": "Central Asia"
+  },
+  {
+   "id": "q8",
+   "q": "The Taiwan Strait separates Taiwan from which Chinese province?",
+   "options": [
+    "Guangdong",
+    "Zhejiang",
+    "Fujian",
+    "Hainan"
+   ],
+   "answer": 2,
+   "explanation": "Fujian faces Taiwan across a strait about 130–180 km wide. Taiwan also holds Kinmen and Matsu islands just off Fujian's coast.",
+   "lo": "LO2",
+   "concept": "Taiwan Strait geography",
+   "tag": "China & Taiwan · map"
+  },
+  {
+   "id": "q9",
+   "q": "The 1960 Indus Waters Treaty divides the Indus river system between which two countries?",
+   "options": [
+    "India and Bangladesh",
+    "India and Pakistan",
+    "China and India",
+    "Pakistan and Afghanistan"
+   ],
+   "answer": 1,
+   "explanation": "Brokered by the World Bank, it gave India the eastern rivers and Pakistan the western rivers. India said in April 2025 it was holding the treaty in abeyance after the Pahalgam attack; Pakistan called any stoppage of water an act of war.",
+   "lo": "LO3",
+   "concept": "Indus Waters Treaty",
+   "tag": "South Asia"
+  },
+  {
+   "id": "q10",
+   "q": "The narrowest point of the Strait of Hormuz lies between Iran and which country's Musandam exclave?",
+   "options": [
+    "United Arab Emirates",
+    "Oman",
+    "Qatar",
+    "Saudi Arabia"
+   ],
+   "answer": 1,
+   "explanation": "Oman's Musandam peninsula is separated from the rest of Oman by UAE territory. About a fifth of world oil consumption passes through Hormuz.",
+   "lo": "LO1",
+   "concept": "Strait of Hormuz location",
+   "tag": "Gulf · map"
+  }
+ ]
+}

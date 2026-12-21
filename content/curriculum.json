@@ -1,0 +1,1028 @@
+{
+ "title": "Geography & Geopolitics: an 18-week course",
+ "startDate": "2026-12-20",
+ "passMark": 0.7,
+ "baseline": {
+  "id": "w00d0",
+  "lesson": 0,
+  "date": "2026-12-20",
+  "kind": "baseline",
+  "title": "Welcome & baseline quiz"
+ },
+ "los": {
+  "LO1": "Physical geography",
+  "LO2": "Political map",
+  "LO3": "Geopolitical issues",
+  "REV": "Cumulative review"
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "region": "Foundations: maps, chokepoints & institutions",
+   "lessons": [
+    {
+     "id": "w01d1",
+     "lesson": 1,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2026-12-22",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w01d2",
+     "lesson": 2,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2026-12-23",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w01d3",
+     "lesson": 3,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2026-12-25",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w01d4",
+     "lesson": 4,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2026-12-26",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w01d5",
+     "lesson": 5,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2026-12-27",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "region": "North America",
+   "lessons": [
+    {
+     "id": "w02d1",
+     "lesson": 6,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2026-12-29",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w02d2",
+     "lesson": 7,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2026-12-30",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w02d3",
+     "lesson": 8,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-01-01",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w02d4",
+     "lesson": 9,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-01-02",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w02d5",
+     "lesson": 10,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-01-03",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "region": "Central America & the Caribbean",
+   "lessons": [
+    {
+     "id": "w03d1",
+     "lesson": 11,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-01-05",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w03d2",
+     "lesson": 12,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-01-06",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w03d3",
+     "lesson": 13,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-01-08",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w03d4",
+     "lesson": 14,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-01-09",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w03d5",
+     "lesson": 15,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-01-10",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "region": "South America",
+   "lessons": [
+    {
+     "id": "w04d1",
+     "lesson": 16,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-01-12",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w04d2",
+     "lesson": 17,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-01-13",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w04d3",
+     "lesson": 18,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-01-15",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w04d4",
+     "lesson": 19,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-01-16",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w04d5",
+     "lesson": 20,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-01-17",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "region": "Western Europe & the EU",
+   "lessons": [
+    {
+     "id": "w05d1",
+     "lesson": 21,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-01-19",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w05d2",
+     "lesson": 22,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-01-20",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w05d3",
+     "lesson": 23,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-01-22",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w05d4",
+     "lesson": 24,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-01-23",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w05d5",
+     "lesson": 25,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-01-24",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "region": "Central & Eastern Europe, the Baltics, the Balkans",
+   "lessons": [
+    {
+     "id": "w06d1",
+     "lesson": 26,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-01-26",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w06d2",
+     "lesson": 27,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-01-27",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w06d3",
+     "lesson": 28,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-01-29",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w06d4",
+     "lesson": 29,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-01-30",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w06d5",
+     "lesson": 30,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-01-31",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "region": "Russia, Ukraine, Belarus, the Caucasus",
+   "lessons": [
+    {
+     "id": "w07d1",
+     "lesson": 31,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-02-02",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w07d2",
+     "lesson": 32,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-02-03",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w07d3",
+     "lesson": 33,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-02-05",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w07d4",
+     "lesson": 34,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-02-06",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w07d5",
+     "lesson": 35,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-02-07",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "region": "Middle East: the Levant, Turkey, Iran",
+   "lessons": [
+    {
+     "id": "w08d1",
+     "lesson": 36,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-02-09",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w08d2",
+     "lesson": 37,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-02-10",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w08d3",
+     "lesson": 38,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-02-12",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w08d4",
+     "lesson": 39,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-02-13",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w08d5",
+     "lesson": 40,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-02-14",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "region": "Arabian Peninsula & the Gulf",
+   "lessons": [
+    {
+     "id": "w09d1",
+     "lesson": 41,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-02-16",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w09d2",
+     "lesson": 42,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-02-17",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w09d3",
+     "lesson": 43,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-02-19",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w09d4",
+     "lesson": 44,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-02-20",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w09d5",
+     "lesson": 45,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-02-21",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "region": "North Africa & the Sahel",
+   "lessons": [
+    {
+     "id": "w10d1",
+     "lesson": 46,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-02-23",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w10d2",
+     "lesson": 47,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-02-24",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w10d3",
+     "lesson": 48,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-02-26",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w10d4",
+     "lesson": 49,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-02-27",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w10d5",
+     "lesson": 50,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-02-28",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "region": "West & Central Africa",
+   "lessons": [
+    {
+     "id": "w11d1",
+     "lesson": 51,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-03-02",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w11d2",
+     "lesson": 52,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-03-03",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w11d3",
+     "lesson": 53,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-03-05",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w11d4",
+     "lesson": 54,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-03-06",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w11d5",
+     "lesson": 55,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-03-07",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "region": "East Africa, the Horn & Southern Africa",
+   "lessons": [
+    {
+     "id": "w12d1",
+     "lesson": 56,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-03-09",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w12d2",
+     "lesson": 57,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-03-10",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w12d3",
+     "lesson": 58,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-03-12",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w12d4",
+     "lesson": 59,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-03-13",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w12d5",
+     "lesson": 60,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-03-14",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "region": "Central Asia & Afghanistan",
+   "lessons": [
+    {
+     "id": "w13d1",
+     "lesson": 61,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-03-16",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w13d2",
+     "lesson": 62,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-03-17",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w13d3",
+     "lesson": 63,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-03-19",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w13d4",
+     "lesson": 64,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-03-20",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w13d5",
+     "lesson": 65,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-03-21",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "region": "South Asia",
+   "lessons": [
+    {
+     "id": "w14d1",
+     "lesson": 66,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-03-23",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w14d2",
+     "lesson": 67,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-03-24",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w14d3",
+     "lesson": 68,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-03-26",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w14d4",
+     "lesson": 69,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-03-27",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w14d5",
+     "lesson": 70,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-03-28",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "region": "China, Taiwan, Mongolia",
+   "lessons": [
+    {
+     "id": "w15d1",
+     "lesson": 71,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-03-30",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w15d2",
+     "lesson": 72,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-03-31",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w15d3",
+     "lesson": 73,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-04-02",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w15d4",
+     "lesson": 74,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-04-03",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w15d5",
+     "lesson": 75,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-04-04",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "region": "Japan & the Korean Peninsula",
+   "lessons": [
+    {
+     "id": "w16d1",
+     "lesson": 76,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-04-06",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w16d2",
+     "lesson": 77,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-04-07",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w16d3",
+     "lesson": 78,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-04-09",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w16d4",
+     "lesson": 79,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-04-10",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w16d5",
+     "lesson": 80,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-04-11",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "region": "Southeast Asia & the South China Sea",
+   "lessons": [
+    {
+     "id": "w17d1",
+     "lesson": 81,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-04-13",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w17d2",
+     "lesson": 82,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-04-14",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w17d3",
+     "lesson": 83,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-04-16",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w17d4",
+     "lesson": 84,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-04-17",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w17d5",
+     "lesson": 85,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-04-18",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  },
+  {
+   "week": 18,
+   "region": "Oceania, the Pacific, the Arctic & Antarctica + Global capstone",
+   "lessons": [
+    {
+     "id": "w18d1",
+     "lesson": 86,
+     "day": 1,
+     "dow": "Tue",
+     "date": "2027-04-20",
+     "lo": "LO1",
+     "focus": "Physical geography",
+     "kind": "lesson"
+    },
+    {
+     "id": "w18d2",
+     "lesson": 87,
+     "day": 2,
+     "dow": "Wed",
+     "date": "2027-04-21",
+     "lo": "LO2",
+     "focus": "Political map",
+     "kind": "lesson"
+    },
+    {
+     "id": "w18d3",
+     "lesson": 88,
+     "day": 3,
+     "dow": "Fri",
+     "date": "2027-04-23",
+     "lo": "LO3",
+     "focus": "Geopolitics: history & drivers",
+     "kind": "lesson"
+    },
+    {
+     "id": "w18d4",
+     "lesson": 89,
+     "day": 4,
+     "dow": "Sat",
+     "date": "2027-04-24",
+     "lo": "LO3",
+     "focus": "Geopolitics: current flashpoint",
+     "kind": "lesson"
+    },
+    {
+     "id": "w18d5",
+     "lesson": 90,
+     "day": 5,
+     "dow": "Sun",
+     "date": "2027-04-25",
+     "lo": "ALL",
+     "focus": "Section quiz & weekly recap",
+     "kind": "section"
+    }
+   ]
+  }
+ ]
+}
