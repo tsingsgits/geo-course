@@ -1,0 +1,193 @@
+{
+ "id": "w01d1",
+ "kind": "lesson",
+ "week": 1,
+ "title": "How to read a world map: grid, projections and the narrow doors of the sea",
+ "region": "Foundations: maps, chokepoints & institutions",
+ "loLabel": "LO1 · Physical geography",
+ "map": {
+  "center": [
+   18,
+   30
+  ],
+  "zoom": 2,
+  "markers": [
+   {
+    "name": "Strait of Hormuz",
+    "lat": 26.57,
+    "lng": 56.25,
+    "note": "27°N, 56°E. Iran to the north, Oman to the south. The Persian Gulf's only sea exit."
+   },
+   {
+    "name": "Bab-el-Mandeb",
+    "lat": 12.58,
+    "lng": 43.33,
+    "note": "13°N, 43°E. Yemen to the east, Djibouti and Eritrea to the west. Southern door of the Red Sea."
+   },
+   {
+    "name": "Suez Canal",
+    "lat": 30.6,
+    "lng": 32.33,
+    "note": "31°N, 32°E. Egypt. Northern door of the Red Sea, to the Mediterranean."
+   },
+   {
+    "name": "Strait of Malacca",
+    "lat": 2.5,
+    "lng": 101.3,
+    "note": "3°N, 101°E. Malay Peninsula and Sumatra. Indian Ocean to South China Sea."
+   },
+   {
+    "name": "Panama Canal",
+    "lat": 9.1,
+    "lng": -79.7,
+    "note": "9°N, 80°W. Atlantic to Pacific, fed by fresh water from Gatun Lake."
+   },
+   {
+    "name": "Bosporus",
+    "lat": 41.12,
+    "lng": 29.07,
+    "note": "41°N, 29°E. Türkiye. The way out of the Black Sea."
+   },
+   {
+    "name": "Strait of Gibraltar",
+    "lat": 35.97,
+    "lng": -5.5,
+    "note": "36°N, 6°W. Spain and Morocco. Mediterranean to Atlantic."
+   },
+   {
+    "name": "Cape of Good Hope",
+    "lat": -34.36,
+    "lng": 18.47,
+    "note": "34°S, 18°E. South Africa. Not a chokepoint: the open-sea detour when Suez is unsafe."
+   }
+  ]
+ },
+ "mentalMap": "WEST <----------------------> EAST\n\nGibraltar 36N        Bosporus 41N\n    |                     |\n    +--- Mediterranean ---+\n    |          |\n    |       Suez 31N\n    |          |      Persian Gulf\nATLANTIC    Red Sea        |\n    |          |       Hormuz 27N\n    |   Bab-el-Mandeb      |\n    |         13N          |\n    |          |           |\n    |          +-----+-----+\n    |                |\n    |          INDIAN OCEAN--Malacca\n    |                |         3N\n    +- Cape of Good -+         |\n       Hope 34S            PACIFIC\n\nFar west, across the Atlantic:\nPanama Canal 9N, 80W, to the Pacific\n\nShanghai to Rotterdam, in order:\nMalacca > Indian Ocean\n> Bab-el-Mandeb > Red Sea > Suez\n> Mediterranean > Gibraltar",
+ "lessonHtml": "<p>Every region in this course hangs on one skill: looking at a map and knowing what it is telling you, and what it is hiding. Three tools get you most of the way.</p>\n<h3>1. The grid: an address for every place</h3>\n<p><b>Latitude</b> measures how far north or south you are, from 0° at the Equator to 90° at the poles. <b>Longitude</b> measures how far east or west you are of the Prime Meridian at Greenwich, up to 180°. Latitude always comes first. One degree of latitude is about 111 km everywhere. A degree of longitude is also about 111 km at the Equator, but shrinks to zero at the poles, where the meridians meet.</p>\n<p>Latitude also hints at climate: warm and wet near the Equator, with many of the great deserts around 20–30°, and cold towards the poles. So \"27°N, 56°E\" already suggests somewhere hot, dry and well east of Greenwich. It is the Strait of Hormuz.</p>\n<h3>2. The projection: every flat map distorts</h3>\n<p>You cannot flatten a globe without stretching something. The <b>Mercator</b> projection (1569) keeps compass angles true, so a constant bearing is a straight line. That made it superb for navigation. The cost is size: places swell as you move away from the Equator. Greenland looks about as big as Africa, yet Africa is roughly <b>14 times larger</b>. <b>Equal-area</b> maps, such as Equal Earth, keep relative sizes right but give up true angles.</p>\n<p>This is now diplomacy too. On 4 September 2026 the UN General Assembly voted 164–1, with six abstentions, for a non-binding resolution promoting Equal Earth. Togo's foreign ministry said it does not challenge Mercator's use in navigation. The United States voted no, saying the text promoted an \"ideological agenda\".</p>\n<h3>3. The oceans and their narrow doors</h3>\n<p>There is one connected global ocean, usually divided into five: Pacific, Atlantic, Indian, Southern and Arctic. Ships can go almost anywhere on it, but land squeezes the shortest routes into a few <b>chokepoints</b>. Sort them into two types:</p>\n<ul><li><b>Shortcuts</b> have a detour. If Bab-el-Mandeb or Suez is unsafe, ships can round Africa's Cape of Good Hope. UNCTAD put Shenzhen to Rotterdam at about 31 days via Suez and 41 via the Cape. You lose time and money, but the cargo arrives.</li>\n<li><b>Dead ends</b> do not. The Persian Gulf has one sea exit, <b>Hormuz</b>, only 21 miles wide at its narrowest. Some oil can leave by pipeline, but a ship inside has no other way out.</li></ul>\n<p>Keep the two you missed in the baseline apart by position. <b>Hormuz</b> is on the <i>east</i> side of Arabia, between Iran and Oman. <b>Bab-el-Mandeb</b> is at the <i>southwest</i> corner, between Yemen and the Horn of Africa (Djibouti and Eritrea).</p>\n<p>The <b>Panama Canal</b> is a different kind of door. Its locks lift ships using fresh water from <b>Gatun Lake</b>, so its limit is rainfall. After record-low November rain, the canal will cut the maximum draft in its larger locks from 50 to 49 feet on 27 December. Less depth means less cargo per ship.</p>",
+ "keyFacts": [
+  "Latitude comes first and runs north–south. <b>One degree of latitude is about 111 km</b>.",
+  "<b>Mercator keeps angles and distorts size.</b> Africa is about 14 times larger than Greenland.",
+  "<b>Hormuz is a dead end</b> (the Persian Gulf's only sea exit). <b>Bab-el-Mandeb and Suez are shortcuts</b> (the detour is the Cape of Good Hope)."
+ ],
+ "whyItMatters": "<p>In the first half of 2025, before this year's war, about 20.9 million barrels of oil a day moved through Hormuz, roughly a quarter of all seaborne oil, and 23.2 million through Malacca (US EIA). For a hardware supply chain, ask of each lane: <b>is this a shortcut or a dead end?</b> A blocked shortcut adds days, which you can cover with buffer stock and earlier orders. A blocked dead end removes supply, so you need another source.</p>",
+ "news": [
+  {
+   "date": "2026-12-19",
+   "title": "Iran says it is stepping up action against ship-to-ship oil transfers near Hormuz",
+   "summary": "Iran's Revolutionary Guard said tankers making \"unauthorised\" transfers hit mines; the claims are not independently verified. The UK's maritime agency UKMTO verified 174 transits in the week to 16 December, about 80% below pre-war levels. Estimates of oil volume are much higher than ship counts suggest, partly because many ships switch off their trackers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Suez Canal expects $6.4bn in 2026 revenue as ships return",
+   "summary": "The canal authority's chairman said November revenue rose 105% on the year to $780m. Maersk is targeting a full return by the first quarter of 2027, subject to regional conditions.",
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/maritime/2026/12/17/suez-canal-eyes-6-4bn-in-2026-revenue-as-shipping-recovery-accelerates/"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "World Oil Transit Chokepoints",
+   "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+   "source": "US EIA"
+  },
+  {
+   "title": "How many oceans are there?",
+   "url": "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+   "source": "NOAA"
+  },
+  {
+   "title": "UN votes to adopt new world map that reflects Africa's true size",
+   "url": "https://www.aljazeera.com/news/2026/9/4/un-votes-to-adopt-new-world-map-that-reflects-africas-true-size",
+   "source": "Al Jazeera"
+  },
+  {
+   "title": "Map projections, with interactive comparisons of size",
+   "url": "https://data.europa.eu/apps/data-visualisation-guide/map-projections",
+   "source": "European Union data portal"
+  },
+  {
+   "title": "Panama Canal cuts draft limit after record-low November rainfall",
+   "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+   "source": "gCaptain"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "What does the Mercator projection preserve, making it useful for navigation?",
+   "options": [
+    "The relative size of continents",
+    "True distances between any two points",
+    "Compass angles, so a constant bearing is a straight line",
+    "The length of a degree of longitude at every latitude"
+   ],
+   "answer": 2,
+   "explanation": "Mercator keeps angles true. The price is size distortion that grows away from the Equator, which is why Greenland looks as big as Africa.",
+   "lo": "LO1",
+   "concept": "Mercator projection trade-off",
+   "tag": "Foundations · maps"
+  },
+  {
+   "id": "q2",
+   "q": "A tanker reports its position as about 27°N, 56°E. Which chokepoint is it in?",
+   "options": [
+    "Suez Canal",
+    "Strait of Malacca",
+    "Panama Canal",
+    "Strait of Hormuz"
+   ],
+   "answer": 3,
+   "explanation": "Hormuz lies near 27°N, 56°E between Iran and Oman. Suez is near 31°N, 32°E, Malacca near 3°N, 101°E, and Panama is west of Greenwich at 80°W.",
+   "lo": "LO1",
+   "concept": "Strait of Hormuz location",
+   "tag": "Foundations · map"
+  },
+  {
+   "id": "q3",
+   "q": "A container ship sails from Shanghai to Rotterdam via Suez. Which strait does it pass through to enter the Red Sea?",
+   "options": [
+    "Bab-el-Mandeb",
+    "Strait of Hormuz",
+    "Strait of Gibraltar",
+    "Bosporus"
+   ],
+   "answer": 0,
+   "explanation": "Bab-el-Mandeb is the southern door of the Red Sea, reached from the Gulf of Aden. Hormuz leads into the Persian Gulf, on the other side of Arabia.",
+   "lo": "LO1",
+   "concept": "Bab-el-Mandeb location",
+   "tag": "Foundations · map"
+  },
+  {
+   "id": "q4",
+   "q": "Why is closing Hormuz harder for shipping to work around than closing Bab-el-Mandeb?",
+   "options": [
+    "Hormuz is the only route between the Atlantic and Indian Oceans",
+    "The Persian Gulf has no other sea exit, while Red Sea traffic can go around the Cape of Good Hope",
+    "Hormuz relies on locks that take months to repair",
+    "Bab-el-Mandeb is too shallow for oil tankers"
+   ],
+   "answer": 1,
+   "explanation": "Hormuz is a dead end: ships in the Persian Gulf have no other way out by sea. Bab-el-Mandeb is a shortcut, so ships can take the longer Cape route.",
+   "lo": "LO1",
+   "concept": "Shortcut vs dead-end chokepoints",
+   "tag": "Foundations · cause and effect"
+  },
+  {
+   "id": "q5",
+   "q": "Review: the Panama Canal is lowering its maximum ship draft on 27 December 2026. What is the main cause?",
+   "options": [
+    "Sand blown into the channel from nearby deserts",
+    "Naval mines near the Caribbean entrance",
+    "Low rainfall reducing the fresh water in Gatun Lake",
+    "Falling sea levels in the Pacific"
+   ],
+   "answer": 2,
+   "explanation": "The locks run on fresh water from Gatun Lake. After record-low November rain, the canal authority cut the limit in its larger locks from 50 to 49 feet.",
+   "lo": "REV",
+   "concept": "Panama Canal water dependency",
+   "tag": "Review · baseline"
+  }
+ ]
+}
