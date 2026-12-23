@@ -1,0 +1,193 @@
+{
+ "id": "w01d2",
+ "kind": "lesson",
+ "week": 1,
+ "title": "Who belongs to what: the UN, NATO, the EU and who can say no",
+ "region": "Foundations: maps, chokepoints & institutions",
+ "loLabel": "LO2 · Political map",
+ "map": {
+  "center": [
+   47,
+   5
+  ],
+  "zoom": 3,
+  "markers": [
+   {
+    "name": "New York: UN headquarters",
+    "lat": 40.749,
+    "lng": -73.968,
+    "note": "41°N, 74°W. Seat of the General Assembly and the Security Council."
+   },
+   {
+    "name": "Brussels: NATO and EU",
+    "lat": 50.85,
+    "lng": 4.35,
+    "note": "51°N, 4°E. Home to NATO headquarters and the main EU institutions. Two clubs, one city."
+   },
+   {
+    "name": "Geneva: UN and WTO",
+    "lat": 46.2,
+    "lng": 6.14,
+    "note": "46°N, 6°E. UN European office and the World Trade Organization, in non-EU Switzerland."
+   },
+   {
+    "name": "The Hague: world courts",
+    "lat": 52.08,
+    "lng": 4.3,
+    "note": "52°N, 4°E. The International Court of Justice (states) and the International Criminal Court (individuals)."
+   },
+   {
+    "name": "Oslo, Norway: NATO, not EU",
+    "lat": 59.91,
+    "lng": 10.75,
+    "note": "60°N, 11°E. A founding NATO member outside the EU, though inside Schengen."
+   },
+   {
+    "name": "Vienna, Austria: EU, not NATO",
+    "lat": 48.21,
+    "lng": 16.37,
+    "note": "48°N, 16°E. EU member outside NATO. OPEC's headquarters is here too."
+   },
+   {
+    "name": "Ankara, Türkiye: NATO, not EU",
+    "lat": 39.93,
+    "lng": 32.86,
+    "note": "40°N, 33°E. In NATO since 1952 and an EU candidate. Controls the Bosporus."
+   },
+   {
+    "name": "Kyiv, Ukraine: in neither",
+    "lat": 50.45,
+    "lng": 30.52,
+    "note": "50°N, 31°E. EU candidate. Seven land neighbours, four of them in both NATO and the EU."
+   }
+  ]
+ },
+ "mentalMap": "NATO only = N   EU only = E\nBoth = B        Neither = x\n\nNORTH\nIceland N   Norway N   Sweden B\n                       Finland B\nWEST                       EAST\nIreland E  UK N\n     Belgium B  Germany B  Poland B\n     (Brussels)            |\n     France B              Ukraine x\n     Switzerland x         |\n           Austria E  Hungary B\nSpain B    Italy B    Romania B\n                      Bulgaria B\nSOUTH\n      Malta E   Greece B  Turkiye N\n                       Cyprus E\n\nWest across the Atlantic:\nUSA N, Canada N\n\nAround Ukraine, clockwise from N:\nBelarus x > Russia x > (Black Sea)\n> Romania B > Moldova x > Romania B\n> Hungary B > Slovakia B > Poland B",
+ "lessonHtml": "<p>Yesterday's map was about water. Today's is about membership: which countries have promised what to whom. For any institution, ask two questions: <b>who is in?</b> and <b>who can say no?</b></p>\n<h3>1. The UN: nearly everyone, with five vetoes</h3>\n<p>The UN has <b>193 member states</b>. The newest is South Sudan, admitted in 2011. The Holy See and the State of Palestine are non-member observer states. Taiwan and Kosovo, each recognised by some states but not others, are not members.</p>\n<p>In the <b>General Assembly</b> every state has one vote, but most resolutions are recommendations. The <b>Security Council</b> can make decisions that bind all members, including sanctions. It has 15 seats: ten elected for two-year terms and five permanent, the <b>P5</b>: China, France, Russia, the UK and the US. A substantive decision needs nine votes and <i>no</i> vote against from any P5 member. That is the <b>veto</b>. Abstaining does not block.</p>\n<p>On 1 January, Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe replace Denmark, Greece, Pakistan, Panama and Somalia.</p>\n<h3>2. NATO: a defence promise</h3>\n<p>NATO has <b>32 members</b>: 30 in Europe, plus the US and Canada. Finland joined in 2023 and Sweden in 2024. Under <b>Article 5</b>, an armed attack on one is treated as an attack on all, but each ally decides what help it \"deems necessary\", which need not be military. It has been invoked once, after the 9/11 attacks on the United States. NATO decides by consensus, so any member can hold up a decision.</p>\n<h3>3. The EU: shared law and a shared market</h3>\n<p>The EU has <b>27 members</b> with a single market, one external tariff and common laws. It contains smaller circles: 21 members use the euro, and 25 are in the passport-free <b>Schengen</b> area. Many decisions pass by qualified majority: 55% of states representing 65% of the population. Foreign policy, sanctions and new members need <b>unanimity</b>, so one capital can stall the rest.</p>\n<h3>4. The overlap</h3>\n<p><b>Twenty-three countries are in both.</b> The exceptions are what to memorise:</p>\n<ul><li><b>EU, not NATO (4):</b> Austria, Cyprus, Ireland, Malta.</li>\n<li><b>NATO, not EU (9):</b> the US, Canada, the UK, Norway, Iceland, Türkiye, Albania, Montenegro and North Macedonia.</li></ul>\n<p>Now use this on <b>Ukraine</b>, which you missed in the baseline. It has seven land neighbours. Four are in both clubs: <b>Poland, Slovakia, Hungary and Romania</b>. Three are in neither: <b>Moldova</b>, <b>Belarus</b> and <b>Russia</b>. Ukraine is in neither club itself, so it sits exactly on the seam. We return to it in Week 7.</p>\n<h3>5. Looser clubs</h3>\n<p>The <b>G7</b> (rich democracies) and <b>BRICS</b> (led by large emerging economies, now 11 members) coordinate positions but have no mutual defence pact and no common law. Treat them as forums, not alliances.</p>",
+ "keyFacts": [
+  "<b>The P5 are China, France, Russia, the UK and the US.</b> One \"no\" from any of them kills a substantive Security Council resolution. An abstention does not.",
+  "<b>NATO has 32 members, the EU has 27, and 23 are in both.</b> EU but not NATO: Austria, Cyprus, Ireland, Malta.",
+  "<b>Ukraine has seven land neighbours:</b> Poland, Slovakia, Hungary, Romania, Moldova, Belarus, Russia."
+ ],
+ "whyItMatters": "<p>The institution tells you how far a trade rule reaches. UN Security Council sanctions bind every member state. EU sanctions bind EU companies, but can also name firms elsewhere. The EU's 22nd Russia package, adopted on 17 December, widened export controls to items including <b>capacitors, pressure sensors and silicon carbide</b>, and restricted dual-use exports to 19 more entities in Russia and third countries, among them the UAE, India, Türkiye, Serbia and Thailand (Covington). For a hardware supply chain, that means screening distributors and end users, not just the destination country.</p>",
+ "news": [
+  {
+   "date": "2026-12-21",
+   "title": "Security Council backs a two-month caretaker UN chief after deadlock",
+   "summary": "The Council recommended Catherine Pollard of Guyana to lead the UN from 1 January to 28 February, because eleven straw polls since July produced no successor to António Guterres. No candidate won nine votes without opposition from a permanent member. The General Assembly makes the appointment and was scheduled to take it up on 23 December. This is today's veto lesson in action.",
+   "source": "Council on Foreign Relations",
+   "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "EU opens the last negotiating clusters for Ukraine and Moldova",
+   "summary": "All 33 chapters are now open for both countries. Hungary had held up the process for months, linking it to minority education rights in Ukraine, and withdrew its objections in November. Opening chapters is not joining: each must be closed, and every member state must ratify the treaty.",
+   "source": "The New Union Post",
+   "url": "https://newunionpost.eu/2026/12/18/moldova-eu-accession-open-cluster-4-5/"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "Security Council voting system",
+   "url": "https://www.un.org/securitycouncil/content/voting-system",
+   "source": "United Nations"
+  },
+  {
+   "title": "NATO member countries",
+   "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+   "source": "NATO"
+  },
+  {
+   "title": "Facts and figures on the EU: members, euro and Schengen",
+   "url": "https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_en",
+   "source": "European Union"
+  },
+  {
+   "title": "When the EU Council needs unanimity",
+   "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/unanimity/",
+   "source": "Council of the EU"
+  },
+  {
+   "title": "EU adopts 22nd Russia sanctions package",
+   "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/eu-adopts-22nd-russia-sanctions-package-and-related-belarus-sanctions",
+   "source": "Covington"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "A substantive Security Council resolution gets 13 votes in favour, France abstains and Russia votes against. What happens?",
+   "options": [
+    "It passes, because it has more than nine votes",
+    "It fails, because a permanent member voted against",
+    "It fails, because a permanent member abstained",
+    "It goes to the General Assembly, which can make it binding"
+   ],
+   "answer": 1,
+   "explanation": "Russia is one of the five permanent members, so its vote against is a veto. France's abstention alone would not have blocked it.",
+   "lo": "LO2",
+   "concept": "UN Security Council veto",
+   "tag": "Foundations · UN"
+  },
+  {
+   "id": "q2",
+   "q": "Which city, lying between Paris and Amsterdam, hosts both NATO headquarters and the main EU institutions?",
+   "options": [
+    "Geneva",
+    "Strasbourg",
+    "Vienna",
+    "Brussels"
+   ],
+   "answer": 3,
+   "explanation": "Brussels, in Belgium, hosts both. Strasbourg holds European Parliament sessions, but NATO is not based there, and Geneva is in non-EU Switzerland.",
+   "lo": "LO2",
+   "concept": "Brussels hosts NATO and EU",
+   "tag": "Foundations · map"
+  },
+  {
+   "id": "q3",
+   "q": "Which of these countries is in NATO but NOT in the EU?",
+   "options": [
+    "Norway",
+    "Ireland",
+    "Sweden",
+    "Austria"
+   ],
+   "answer": 0,
+   "explanation": "Norway is a founding NATO member that never joined the EU. Ireland and Austria are the reverse, and Sweden is in both.",
+   "lo": "LO2",
+   "concept": "NATO vs EU membership",
+   "tag": "Foundations · membership"
+  },
+  {
+   "id": "q4",
+   "q": "Why could Hungary alone hold up Ukraine's EU accession talks for months?",
+   "options": [
+    "Hungary has a permanent veto that other EU members lack",
+    "NATO must approve every new EU member",
+    "Steps on EU enlargement need the agreement of every member state",
+    "Only countries that border a candidate vote on its accession"
+   ],
+   "answer": 2,
+   "explanation": "Enlargement needs unanimity, so any single member can block it. Many other EU decisions pass by qualified majority.",
+   "lo": "LO2",
+   "concept": "EU unanimity rule",
+   "tag": "Foundations · cause and effect"
+  },
+  {
+   "id": "q5",
+   "q": "Review: which of these countries borders Ukraine and is in neither NATO nor the EU?",
+   "options": [
+    "Slovakia",
+    "Romania",
+    "Moldova",
+    "Bulgaria"
+   ],
+   "answer": 2,
+   "explanation": "Moldova, on Ukraine's southwest, is an EU candidate but in neither club. Slovakia and Romania border Ukraine and are in both. Bulgaria is in both and does not border Ukraine.",
+   "lo": "REV",
+   "concept": "Ukraine's neighbours",
+   "tag": "Review · baseline · map"
+  }
+ ]
+}
