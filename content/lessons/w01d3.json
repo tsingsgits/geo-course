@@ -1,0 +1,187 @@
+{
+ "id": "w01d3",
+ "kind": "lesson",
+ "week": 1,
+ "title": "Who controls a strait? How chokepoints became weapons, from Suez 1956 to today",
+ "region": "Foundations: maps, chokepoints & institutions",
+ "loLabel": "LO3 · Geopolitical issues: history & drivers",
+ "map": {
+  "center": [
+   27,
+   72
+  ],
+  "zoom": 2,
+  "markers": [
+   {
+    "name": "Suez Canal",
+    "lat": 30.6,
+    "lng": 32.33,
+    "note": "31°N, 32°E. Nationalised by Egypt in July 1956. Closed 1956–57 and 1967–75."
+   },
+   {
+    "name": "Bosporus",
+    "lat": 41.12,
+    "lng": 29.07,
+    "note": "41°N, 29°E. Black Sea to the Sea of Marmara. Türkiye holds both shores."
+   },
+   {
+    "name": "Dardanelles",
+    "lat": 40.2,
+    "lng": 26.4,
+    "note": "40°N, 26°E. Sea of Marmara to the Aegean and Mediterranean. Governed, with the Bosporus, by the 1936 Montreux Convention."
+   },
+   {
+    "name": "Strait of Hormuz",
+    "lat": 26.57,
+    "lng": 56.25,
+    "note": "27°N, 56°E. Iran to the north, Oman to the south. Its waters fall within their territorial seas."
+   },
+   {
+    "name": "Kharg Island",
+    "lat": 29.24,
+    "lng": 50.31,
+    "note": "29°N, 50°E. Iran's main oil export terminal, a focus of Iraqi attacks in the 1980s Tanker War."
+   },
+   {
+    "name": "Bab-el-Mandeb",
+    "lat": 12.58,
+    "lng": 43.33,
+    "note": "13°N, 43°E. Yemen to the east, Djibouti and Eritrea to the west. Houthi attacks from late 2023 diverted shipping."
+   },
+   {
+    "name": "Taiwan Strait",
+    "lat": 24.3,
+    "lng": 119.3,
+    "note": "24°N, 119°E. Fujian (China) to the west, Taiwan to the east. About 130 km wide at its narrowest."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n        Black Sea\n            |\n      Bosporus 41N\n            |\n     Dardanelles 40N\n            |\nWEST   Mediterranean           EAST\n            |\n        Suez 31N     Persian Gulf\n            |             |\n         Red Sea      Hormuz 27N\n            |             |\n     Bab-el-Mandeb   Gulf of Oman\n          13N             |\n            |             |\n            +-- Arabian --+\n                  Sea\nSOUTH\n\nWho is on each shore:\nTurkish Straits  Turkiye, both\nSuez             Egypt, both\nHormuz           Iran N, Oman S\nBab-el-Mandeb    Yemen E,\n                 Djibouti/Eritrea W\n\nFar to the east:\nTaiwan Strait 24N, 119E\nFujian (China) W, Taiwan E\nN: East China Sea\nS: South China Sea",
+ "lessonHtml": "<p>Lesson 1 asked where the narrow doors are. Lesson 2 asked who belongs to which club. Today joins them: <b>who may close a door, and what stops them?</b></p>\n<h3>1. Suez: owning the door</h3>\n<p>On 26 July 1956, Egypt's president Gamal Abdel Nasser nationalised the British- and French-owned company that ran the canal. Britain and France, alarmed at losing influence, secretly planned an invasion with Israel, which attacked on 29 October. The United States opposed them, and a UN ceasefire followed on 6 November. Sunken ships kept the canal shut until 1957.</p>\n<p>It closed again in the 1967 Arab–Israeli war and stayed shut for <b>eight years</b>. Ships went round the Cape, which encouraged much bigger tankers. <b>Lesson: a closure can outlast the war, and trade redesigns itself around it.</b></p>\n<h3>2. The Turkish Straits: a door with its own treaty</h3>\n<p>The <b>Bosporus and Dardanelles</b> link the Black Sea to the Mediterranean. The 1936 <b>Montreux Convention</b> lets merchant ships through but gives Türkiye powers over warships. Days after Russia's full-scale invasion of Ukraine in February 2022, Türkiye used it to close the straits to warships, except those returning to a Black Sea base. That stopped Russia reinforcing its Black Sea Fleet from other seas. The rule also binds the other side: in 2024 Türkiye refused passage to two minehunters Britain had given Ukraine.</p>\n<h3>3. Hormuz: the first Tanker War</h3>\n<p>During the 1980–88 Iran–Iraq war, Iraq attacked ships serving Iranian ports to cut Iran's oil income. Iran hit back at ships serving Kuwait and Saudi Arabia, which backed Iraq. A US count lists about 451 attacks from 1981 to 1987. In 1987 the US put its flag on Kuwaiti tankers and escorted them. Mines, small boats and missiles proved cheap ways to threaten costly ships.</p>\n<h3>4. The rulebook, and the hole in it</h3>\n<p>The UN Convention on the Law of the Sea (<b>UNCLOS</b>, 1982) lets states claim a territorial sea of up to 12 nautical miles. In exchange, ships get <b>transit passage</b> through international straits, which bordering states may not suspend.</p>\n<p>But neither Iran nor the US has ratified it. Their positions differ:</p>\n<ul><li><b>Iran</b> says transit passage was a treaty bargain that benefits only parties, and that it has consistently objected. It calls its charges fees for services, not tolls.</li>\n<li><b>The US</b> says transit passage is customary law that binds everyone, and rejects any toll. The head of the UN's shipping agency, the IMO, also sees no legal basis for fees.</li></ul>\n<p>The <b>Taiwan Strait</b> raises a different question. It is about 130 km wide at its narrowest, so a corridor lies beyond any territorial sea. China says it has sovereignty and jurisdiction over the strait's waters and that \"international waters\" has no basis in law. The US says high-seas freedoms apply there.</p>\n<h3>5. Three drivers to look for</h3>\n<ol><li><b>Position:</b> who holds the shore?</li><li><b>Rules:</b> which treaty applies, and who accepts it?</li><li><b>Cheap disruption:</b> who can make passage too risky, even without a navy? From late 2023 Yemen's Houthis, not a recognised government, diverted much Red Sea trade, citing solidarity with Gaza.</li></ol>\n<p>Tomorrow we apply all three to Hormuz today.</p>",
+ "keyFacts": [
+  "<b>Suez was nationalised in 1956 and shut from 1967 to 1975.</b> Eight years of Cape detours encouraged supertankers.",
+  "<b>The 1936 Montreux Convention governs the Bosporus and Dardanelles.</b> It gives Türkiye wartime powers over warships.",
+  "<b>Transit passage</b> (UNCLOS) cannot be suspended by bordering states. <b>Iran and the US have not ratified UNCLOS</b>, and disagree on whether the rule binds Iran."
+ ],
+ "whyItMatters": "<p>Closures hit goods you may not think of as Gulf cargo. Before the war, Qatar supplied about <b>a third of the world's commercial helium</b>, made mostly alongside its liquefied natural gas and shipped out through Hormuz. Chip fabs blow helium across the back of wafers to control temperature during <b>etching</b>, and cheaper gases work less well (Scientific American). For your suppliers, look one step past the part: which process gases, resins or metals does it need, and which door do they pass through?</p>",
+ "news": [
+  {
+   "date": "2026-12-24",
+   "title": "Attacks on ships spread beyond Hormuz to Fujairah and Basra",
+   "summary": "Kpler and MarineTraffic data show 126 Hormuz crossings last week, down from 215 the week before. A gas carrier was hit near Fujairah and a tanker near Basra. Iran's Revolutionary Guard said three tankers had struck mines, which is unverified. Responsibility for individual attacks has not been independently established. The US says its blockade of Iranian ports continues.",
+   "source": "The National",
+   "url": "https://thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "UN reports progress with Iran on a safe-shipping mechanism for Hormuz",
+   "summary": "The plan would start with fertiliser cargoes, with the UN coordinating ship movements. It still needs political agreement, so it does not mean the strait is reopening. The IMO counted 157 attacks or incidents involving ships from 28 February to 13 December, with 27 seafarers killed.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "The Suez Crisis, 1956",
+   "url": "https://history.state.gov/milestones/1953-1960/suez",
+   "source": "US Office of the Historian"
+  },
+  {
+   "title": "UNCLOS Part III: straits used for international navigation",
+   "url": "https://www.un.org/Depts/los/convention_agreements/texts/unclos/part3.htm",
+   "source": "United Nations"
+  },
+  {
+   "title": "Can Iran legally impose tolls on the Strait of Hormuz?",
+   "url": "https://www.al-monitor.com/originals/2026/04/explainer-can-iran-legally-impose-tolls-strait-hormuz",
+   "source": "Al-Monitor"
+  },
+  {
+   "title": "Managing Montreux: Turkey and the war in the Black Sea",
+   "url": "https://carnegieendowment.org/europe/research/2026/07/managing-montreux-turkey-and-the-russia-ukraine-war-in-the-black-sea",
+   "source": "Carnegie Endowment"
+  },
+  {
+   "title": "The Tanker War (written in 1988)",
+   "url": "https://www.usni.org/magazines/proceedings/1988/may/tanker-war",
+   "source": "US Naval Institute"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "What was the immediate trigger of the 1956 Suez Crisis?",
+   "options": [
+    "Egypt nationalised the company that ran the canal",
+    "Israel closed the canal to Egyptian ships",
+    "The Soviet Union mined the canal",
+    "The UN placed the canal under international control"
+   ],
+   "answer": 0,
+   "explanation": "Nasser nationalised the British- and French-owned Suez Canal Company on 26 July 1956. Britain, France and Israel then planned the invasion that began in October.",
+   "lo": "LO3",
+   "concept": "Suez Crisis 1956",
+   "tag": "Foundations · history"
+  },
+  {
+   "id": "q2",
+   "q": "A warship in the Mediterranean is heading for the Black Sea. Which straits must it pass, in order?",
+   "options": [
+    "Bosporus, then Dardanelles",
+    "Gibraltar, then Bosporus",
+    "Bab-el-Mandeb, then Suez",
+    "Dardanelles, then Bosporus"
+   ],
+   "answer": 3,
+   "explanation": "From the Mediterranean, the Dardanelles comes first, then the Sea of Marmara, then the Bosporus. Türkiye holds both shores of each.",
+   "lo": "LO3",
+   "concept": "Turkish Straits location",
+   "tag": "Foundations · map"
+  },
+  {
+   "id": "q3",
+   "q": "In early 2022 Russia could not reinforce its Black Sea Fleet with warships based in other seas. Why?",
+   "options": [
+    "NATO blockaded the Strait of Gibraltar",
+    "Türkiye closed the straits to warships under the Montreux Convention",
+    "The UN Security Council banned Russian warships",
+    "Egypt closed the Suez Canal to Russia"
+   ],
+   "answer": 1,
+   "explanation": "Montreux lets Türkiye bar warships in wartime, except those returning to a Black Sea base. A Security Council ban would have faced Russia's own veto, as you saw in Lesson 2.",
+   "lo": "LO3",
+   "concept": "Montreux Convention",
+   "tag": "Foundations · cause and effect"
+  },
+  {
+   "id": "q4",
+   "q": "Which statement best describes Iran's legal argument about transit passage through Hormuz?",
+   "options": [
+    "UNCLOS lets any bordering state suspend transit passage",
+    "Hormuz is not used for international navigation",
+    "Transit passage is a treaty right for UNCLOS parties, and Iran has not ratified the treaty",
+    "The Montreux Convention gives Iran control of Hormuz"
+   ],
+   "answer": 2,
+   "explanation": "Iran signed but never ratified UNCLOS, and says the right benefits only parties. The US, also not a party, says transit passage is customary law that binds Iran anyway.",
+   "lo": "LO3",
+   "concept": "Transit passage dispute",
+   "tag": "Foundations · who argues what"
+  },
+  {
+   "id": "q5",
+   "q": "Review: you sail north through the Taiwan Strait, from the South China Sea to the East China Sea. Which land is on your left (west)?",
+   "options": [
+    "Luzon, in the Philippines",
+    "Fujian province, in mainland China",
+    "Kyushu, in Japan",
+    "Hainan island, in China"
+   ],
+   "answer": 1,
+   "explanation": "Fujian faces Taiwan across the strait, so heading north it is on your left and Taiwan is on your right. Luzon lies south of Taiwan, Hainan far to the southwest and Kyushu to the northeast.",
+   "lo": "REV",
+   "concept": "Taiwan Strait geography",
+   "tag": "Review · baseline · map"
+  }
+ ]
+}
