@@ -1,0 +1,193 @@
+{
+ "id": "w01d4",
+ "kind": "lesson",
+ "week": 1,
+ "title": "Is Hormuz open? One strait, two blockades and three different numbers",
+ "region": "Foundations: maps, chokepoints & institutions",
+ "loLabel": "LO3 · Geopolitical issues: current flashpoint",
+ "map": {
+  "center": [
+   21.5,
+   49
+  ],
+  "zoom": 4,
+  "markers": [
+   {
+    "name": "Strait of Hormuz",
+    "lat": 26.57,
+    "lng": 56.25,
+    "note": "27°N, 56°E. Iran to the north, Oman to the south. The Persian Gulf's only sea exit."
+   },
+   {
+    "name": "Fujairah",
+    "lat": 25.17,
+    "lng": 56.36,
+    "note": "25°N, 56°E. UAE port on the Gulf of Oman, outside Hormuz. End of the pipeline from Habshan."
+   },
+   {
+    "name": "Habshan",
+    "lat": 23.75,
+    "lng": 53.6,
+    "note": "24°N, 54°E. Abu Dhabi oil and gas field where the UAE bypass pipeline starts."
+   },
+   {
+    "name": "Abqaiq",
+    "lat": 25.94,
+    "lng": 49.67,
+    "note": "26°N, 50°E. Saudi oil processing hub near the Gulf. Start of the East-West pipeline."
+   },
+   {
+    "name": "Yanbu",
+    "lat": 24.09,
+    "lng": 38.06,
+    "note": "24°N, 38°E. Saudi Red Sea port at the end of the East-West pipeline."
+   },
+   {
+    "name": "Ras Laffan",
+    "lat": 25.92,
+    "lng": 51.58,
+    "note": "26°N, 52°E. Qatar's gas export hub, inside the Gulf. Its LNG has no pipeline bypass."
+   },
+   {
+    "name": "Ras Isa",
+    "lat": 15.12,
+    "lng": 42.6,
+    "note": "15°N, 43°E. Fuel port on Yemen's Red Sea coast, in Houthi-held territory. A vessel was struck here on 25 December."
+   },
+   {
+    "name": "Bab-el-Mandeb",
+    "lat": 12.58,
+    "lng": 43.33,
+    "note": "13°N, 43°E. Yemen to the east, Djibouti and Eritrea to the west. The short way from Yanbu to Asia runs through it."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n             Iran\n              |\nPersian Gulf--+--Hormuz 27N--+\n |        |                  |\n |     Habshan ==pipe==> Fujairah\n |     (UAE)             25N\nAbqaiq                       |\n(Saudi)                Gulf of Oman\n |                           |\n pipe, 1,200 km west         |\n |                           |\n v                           |\nYanbu 24N (Red Sea)          |\n |                           |\n v                           |\nRas Isa 15N (Yemen)          |\n |                           |\n v                           |\nBab-el-Mandeb 13N            |\n |                           |\n +------ Arabian Sea --------+\n              |\n              v\n      to India and East Asia\nSOUTH\n\nFrom Yanbu, north leads to Suez\nand the Mediterranean instead.",
+ "lessonHtml": "<p>Yesterday gave you three questions for any strait: who holds the shore, whose rules apply, and who can disrupt it cheaply? Today we use them on Hormuz as it stands this week.</p>\n<h3>1. How we got here</h3>\n<ul><li><b>28 February:</b> the US and Israel strike Iran. Iran closes Hormuz to foreign shipping.</li>\n<li><b>April:</b> a ceasefire begins. Talks in Islamabad fail, and on 13 April the US starts a naval blockade of Iranian ports.</li>\n<li><b>17 June:</b> both presidents sign a memorandum to end the war. The blockade is lifted.</li>\n<li><b>July:</b> the truce collapses on the 8th after attacks by both sides. The blockade returns on the 14th and is still in force.</li></ul>\n<p>So there are <b>two overlapping blockades</b>. Iran restricts who may pass through the strait. The US stops ships going to or from Iran.</p>\n<h3>2. Three numbers, one strait</h3>\n<p>Is Hormuz open? Compare these recent figures:</p>\n<ul><li><b>About 18%:</b> Kpler counted 126 ship crossings last week, or 18 a day. The pre-war norm was about 100 a day.</li>\n<li><b>About 70%:</b> Kpler put oil flow at 11.9 million barrels a day in the week to 22 December, against 17.1 million before the war.</li>\n<li><b>80%:</b> US Secretary of State Marco Rubio's figure for energy flows.</li></ul>\n<p>They measure different things. One large tanker can carry two million barrels, so a few ships can move a lot of oil. Many cross with their trackers off, and each source sets its own size limits and dates. Washington and Tehran also both gain from looking in control. <b>Always ask: a percentage of what, counted by whom, and when?</b></p>\n<h3>3. The way round, and its weak point</h3>\n<p>Two pipelines skip Hormuz. The Saudi <b>East-West</b> line runs from Abqaiq to <b>Yanbu</b> on the Red Sea, with capacity of about 7 million barrels a day. The UAE line runs from Habshan to <b>Fujairah</b> on the Gulf of Oman, with capacity of about 1.5 to 1.8 million.</p>\n<p>But look where they end. From Yanbu, the short route to Asia passes <b>Bab-el-Mandeb</b>. Yemen's Houthis declared a blockade of Saudi shipping in July, saying it answers Saudi restrictions on Yemen's ports and airspace. Fujairah's anchorage has been attacked this month too. <b>A bypass moves the risk; it does not remove it.</b></p>\n<h3>4. Who wants what</h3>\n<ul><li><b>Iran</b> says the US must first end the war, lift the blockade and new sanctions, and honour the June memorandum. Then, it says, Hormuz reopens.</li>\n<li><b>The US</b> says Iran must never get a nuclear weapon and presents the blockade as pressure that is working. President Trump says the US controls the strait, while Iran insists that ships need its permission.</li>\n<li><b>Most Gulf Arab states</b> want full reopening under international law, without Iranian control. <b>Oman</b> has kept talking to Tehran and says it will not charge fees.</li></ul>\n<h3>5. What to watch</h3>\n<p>Look for weekly crossings, attacks at Fujairah, and the UN's plan to move fertiliser cargoes first. That plan still needs a political deal.</p>",
+ "keyFacts": [
+  "<b>Two blockades overlap:</b> Iran restricts passage through Hormuz, and the US blocks ships serving Iranian ports (13 April to June, then again since 14 July).",
+  "<b>Yanbu</b> (Red Sea) and <b>Fujairah</b> (Gulf of Oman) are the two main pipeline exits that avoid Hormuz.",
+  "<b>Pipelines carry crude oil, not LNG.</b> Qatar's gas still has only one sea exit: Hormuz."
+ ],
+ "whyItMatters": "<p>The risk is not only the strait. In April, Iranian strikes halted output at SABIC's Jubail complex on Saudi Arabia's Gulf coast. It makes about <b>70% of the world's high-purity PPE</b>, a resin used in circuit-board laminates. Reuters reported PCB prices up as much as 40% in a month, and one Korean board maker's wait for epoxy resin going from 3 weeks to 15. For each critical part, check two things: which door it ships through, and <b>whether a single plant sits behind that door</b>.</p>",
+ "news": [
+  {
+   "date": "2026-12-25",
+   "title": "Air strike hits a vessel at Yemen's Ras Isa fuel port",
+   "summary": "Houthi-run Al Masirah TV blamed Saudi Arabia and reported two people killed and ten wounded. The Saudi-led coalition denied targeting civilians at the port. The Houthis had already threatened Saudi Arabia's Red Sea ports, which handle the oil that bypasses Hormuz.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Oil ends the week almost flat despite more ship attacks",
+   "summary": "Brent closed at $90.80 a barrel. An analyst said prices eased after President Trump played down imminent military action, but that supply risks remain. India said two of its seafarers were missing after a projectile hit the tanker Al Tarf off Shinas, Oman.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "Mapping every ship to cross Hormuz since the war began",
+   "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+   "source": "Al Jazeera"
+  },
+  {
+   "title": "The State of the Strait: a visual explainer (May 2026)",
+   "url": "https://www.crisisgroup.org/visual-explainers/hormuz/",
+   "source": "International Crisis Group"
+  },
+  {
+   "title": "How much oil is going through Hormuz? Why the data disagree (September 2026)",
+   "url": "https://www.aljazeera.com/news/2026/9/3/how-much-oil-is-going-through-hormuz-how-data-doesnt-match-us-claims",
+   "source": "Al Jazeera"
+  },
+  {
+   "title": "Can three pipelines help oil escape Hormuz?",
+   "url": "https://www.aljazeera.com/economy/2026/3/27/saudi-uae-iraq-can-three-pipelines-help-oil-escape-strait-of-hormuz",
+   "source": "Al Jazeera"
+  },
+  {
+   "title": "Iran war disrupts the circuit board supply chain (April 2026)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/04/27/iran-war-disrupts-the-circuit-board-supply-chain-raises-costs-for-tech-firms",
+   "source": "Reuters via The Star"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which of these ports lets Gulf crude reach the open ocean without passing through the Strait of Hormuz?",
+   "options": [
+    "Ras Laffan, Qatar",
+    "Jubail, Saudi Arabia",
+    "Fujairah, UAE",
+    "Basra, Iraq"
+   ],
+   "answer": 2,
+   "explanation": "Fujairah is on the Gulf of Oman, outside the strait, and is fed by a pipeline from Habshan. The other three export from inside the Persian Gulf.",
+   "lo": "LO3",
+   "concept": "Hormuz bypass pipelines",
+   "tag": "Foundations · map"
+  },
+  {
+   "id": "q2",
+   "q": "Last week, ship crossings of Hormuz were about 18% of the pre-war level, while oil flow was put at about 70%. What best explains the gap?",
+   "options": [
+    "Ship counts and oil volumes measure different things, and many ships cross untracked",
+    "Pipeline oil from Yanbu is counted as Hormuz traffic",
+    "Oil flow before the war was far lower than usual",
+    "The Suez Canal took over most of Hormuz's oil"
+   ],
+   "answer": 0,
+   "explanation": "A few very large tankers can carry a lot of oil, and ships with trackers off are easily missed in crossing counts. Yanbu oil never passes through Hormuz.",
+   "lo": "LO3",
+   "concept": "Reading Hormuz traffic data",
+   "tag": "Foundations · cause and effect"
+  },
+  {
+   "id": "q3",
+   "q": "Why can't the Saudi and UAE bypass pipelines replace Qatar's lost exports of liquefied natural gas?",
+   "options": [
+    "Qatar is not allowed to trade with Saudi Arabia",
+    "The pipelines end inside the Persian Gulf",
+    "LNG can only be sold in Europe",
+    "They carry crude oil, and Qatar's LNG leaves by ship from inside the Gulf"
+   ],
+   "answer": 3,
+   "explanation": "Both bypass lines are for crude oil. LNG is loaded on special carriers at Ras Laffan, so its only sea exit is Hormuz.",
+   "lo": "LO3",
+   "concept": "LNG has no Hormuz bypass",
+   "tag": "Foundations · energy"
+  },
+  {
+   "id": "q4",
+   "q": "In December 2026, what did Iran's foreign minister say must happen before Hormuz reopens?",
+   "options": [
+    "Oman must hand its side of the strait to Iran",
+    "The US must end the war and lift its blockade and new sanctions",
+    "NATO must take over escorting ships",
+    "The UN must redraw the shipping lanes"
+   ],
+   "answer": 1,
+   "explanation": "Abbas Araghchi said the US must meet Iran's published conditions first, including ending the blockade. The US, for its part, presents the blockade as pressure on Iran.",
+   "lo": "LO3",
+   "concept": "US and Iranian positions on Hormuz",
+   "tag": "Foundations · who wants what"
+  },
+  {
+   "id": "q5",
+   "q": "Review: a tanker loads Saudi crude at Yanbu, on the Red Sea, and takes the shortest sea route to Japan. Which strait does it use to leave the Red Sea?",
+   "options": [
+    "Strait of Hormuz",
+    "Bosporus",
+    "Bab-el-Mandeb",
+    "Strait of Gibraltar"
+   ],
+   "answer": 2,
+   "explanation": "Bab-el-Mandeb, between Yemen and Djibouti/Eritrea, is the Red Sea's southern door. Hormuz is on the other side of Arabia, which is the whole point of the pipeline to Yanbu.",
+   "lo": "REV",
+   "concept": "Bab-el-Mandeb location",
+   "tag": "Review · baseline · map"
+  }
+ ]
+}
