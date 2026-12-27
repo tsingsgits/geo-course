@@ -1,0 +1,425 @@
+{
+ "id": "w01d5",
+ "kind": "section",
+ "week": 1,
+ "title": "Section quiz & recap: maps, chokepoints and who can say no",
+ "region": "Foundations: maps, chokepoints & institutions",
+ "loLabel": "LO1 + LO2 + LO3 · Section quiz",
+ "intro": "<p>Week 1 gave you the tools for the other 17: where the narrow doors are, who belongs to which club, and who can shut what. Read the recap, then take the 20 questions. You need 70% to pass, and you can retake it as often as you like.</p><p><b>Missed some lessons?</b> The recap covers the essentials, so you can start here and go back for whatever you get wrong.</p>",
+ "map": {
+  "center": [
+   25,
+   20
+  ],
+  "zoom": 2,
+  "markers": [
+   {
+    "name": "Strait of Hormuz",
+    "lat": 26.57,
+    "lng": 56.25,
+    "note": "27°N, 56°E. Iran north, Oman south. Dead end: the Persian Gulf's only sea exit."
+   },
+   {
+    "name": "Bab-el-Mandeb",
+    "lat": 12.58,
+    "lng": 43.33,
+    "note": "13°N, 43°E. Yemen east, Djibouti and Eritrea west. Southern door of the Red Sea."
+   },
+   {
+    "name": "Suez Canal",
+    "lat": 30.6,
+    "lng": 32.33,
+    "note": "31°N, 32°E. Egypt. Northern door of the Red Sea."
+   },
+   {
+    "name": "Turkish Straits",
+    "lat": 40.7,
+    "lng": 28.0,
+    "note": "41°N, 28°E. Bosporus and Dardanelles. Türkiye holds both shores, under the Montreux Convention."
+   },
+   {
+    "name": "Strait of Malacca",
+    "lat": 2.5,
+    "lng": 101.3,
+    "note": "3°N, 101°E. Malay Peninsula and Sumatra. Indian Ocean to South China Sea."
+   },
+   {
+    "name": "Panama Canal",
+    "lat": 9.1,
+    "lng": -79.7,
+    "note": "9°N, 80°W. Runs on fresh water from Gatun Lake."
+   },
+   {
+    "name": "Brussels",
+    "lat": 50.85,
+    "lng": 4.35,
+    "note": "51°N, 4°E. NATO headquarters and the main EU institutions."
+   },
+   {
+    "name": "New York",
+    "lat": 40.749,
+    "lng": -73.968,
+    "note": "41°N, 74°W. UN headquarters: General Assembly and Security Council."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n Brussels 51N (NATO + EU)\n     |\n     |         Black Sea\n     |             |\n     |      Turkish Straits 41N\n     |             |\nGibraltar - Mediterranean\n  36N              |\n                Suez 31N\n                   |    Persian Gulf\n                Red Sea       |\n                   |      Hormuz 27N\n           Bab-el-Mandeb      |\n                  13N         |\n                   |          |\n                   +----+-----+\n                        |\n                  Indian Ocean\n                   |        |\n              Cape 34S   Malacca 3N\n                            |\n                    South China Sea\nSOUTH\n\nWest across the Atlantic:\nNew York 41N, 74W (UN)\nPanama Canal 9N, 80W",
+ "recap": [
+  "<b>Maps:</b> latitude comes first and runs north–south, at about 111 km a degree. Every flat map distorts: Mercator keeps angles and stretches size, while Equal Earth keeps relative size.",
+  "<b>Chokepoints:</b> a shortcut (Suez, Bab-el-Mandeb) has a detour round the Cape of Good Hope. A dead end (Hormuz) has no other way out by sea. Panama's limit is fresh water: its larger locks drop to a 49-foot draft today.",
+  "<b>Clubs:</b> the UN has 193 members and five vetoes (China, France, Russia, the UK, the US). NATO has 32 members, the EU has 27, and 23 countries are in both.",
+  "<b>Who may close a strait:</b> Montreux gives Türkiye powers over warships in the Turkish Straits. UNCLOS bars bordering states from suspending transit passage, but Iran and the US have not ratified it and disagree on whether it binds Iran.",
+  "<b>Hormuz now:</b> Iran restricts the strait and the US blockades Iranian ports. Pipelines to Yanbu and Fujairah move some crude around it, but Qatar's gas and helium have no such bypass."
+ ],
+ "keyFacts": [
+  "<b>Hormuz: Iran and Oman. Bab-el-Mandeb: Yemen, facing Djibouti and Eritrea.</b> They sit on opposite sides of Arabia.",
+  "<b>A Security Council decision needs nine votes and no P5 \"no\".</b> An abstention is not a veto.",
+  "<b>EU but not NATO:</b> Austria, Cyprus, Ireland, Malta."
+ ],
+ "whyItMatters": "<p>Turn the week into a three-question check for any critical part. <b>Which door does it pass through?</b> <b>Is that door a shortcut or a dead end?</b> A shortcut costs you days, which buffer stock can cover, while a dead end needs a second source. <b>Whose rules can stop it?</b> A UN sanction binds every member state, an EU one binds EU companies, and a strait can close with no legal ruling at all.</p>",
+ "news": [
+  {
+   "date": "2026-12-26",
+   "title": "Iran says four tankers caught fire after hitting mines near Hormuz",
+   "summary": "The claim comes from Iran's military through state media. Iran's Revolutionary Guard says the strait stays under its control and will not reopen until Washington meets Tehran's conditions. Foreign Minister Abbas Araghchi told Russia's TASS there are no serious negotiations with the US at present.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "General Assembly appoints Catherine Pollard as caretaker UN chief",
+   "summary": "An update to Lesson 2: the Assembly acted on the Security Council's recommendation. Pollard, of Guyana, serves from 1 January to 28 February 2027 and is the first woman to lead the UN. Under the Council's text she will not be considered for the permanent post.",
+   "source": "UN News",
+   "url": "https://news.un.org/en/story/2026/12/1169065"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "World Oil Transit Chokepoints",
+   "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+   "source": "US EIA"
+  },
+  {
+   "title": "What is latitude?",
+   "url": "https://oceanservice.noaa.gov/facts/latitude.html",
+   "source": "NOAA"
+  },
+  {
+   "title": "UN Charter, full text (see Articles 25, 27 and 97)",
+   "url": "https://www.un.org/en/about-us/un-charter/full-text",
+   "source": "United Nations"
+  },
+  {
+   "title": "NATO member countries",
+   "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+   "source": "NATO"
+  },
+  {
+   "title": "The State of the Strait: a visual explainer (May 2026)",
+   "url": "https://www.crisisgroup.org/visual-explainers/hormuz/",
+   "source": "International Crisis Group"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "A ship reports its position as about 9°N, 80°W. Which chokepoint is it at?",
+   "options": [
+    "Strait of Malacca",
+    "Suez Canal",
+    "Panama Canal",
+    "Bab-el-Mandeb"
+   ],
+   "answer": 2,
+   "explanation": "West longitude is the giveaway: Panama is the only one of the four west of Greenwich. Malacca (3°N, 101°E), Suez (31°N, 32°E) and Bab-el-Mandeb (13°N, 43°E) are all in the east.",
+   "lo": "LO1",
+   "concept": "Reading latitude and longitude",
+   "tag": "Physical · map"
+  },
+  {
+   "id": "q2",
+   "q": "Two ports lie on the same meridian, one at 10°N and one at 20°N. Roughly how far apart are they?",
+   "options": [
+    "About 1,110 km",
+    "About 110 km",
+    "About 5,500 km",
+    "It cannot be known without the longitude"
+   ],
+   "answer": 0,
+   "explanation": "One degree of latitude is about 111 km everywhere, so ten degrees is about 1,110 km. Only a degree of longitude changes length with position.",
+   "lo": "LO1",
+   "concept": "Length of a degree of latitude",
+   "tag": "Physical · grid"
+  },
+  {
+   "id": "q3",
+   "q": "You want a world map on which the areas of Africa and Greenland can be compared fairly. Which projection fits best?",
+   "options": [
+    "Mercator",
+    "Any projection, if the map is large enough",
+    "Any flat map centred on the Equator",
+    "Equal Earth"
+   ],
+   "answer": 3,
+   "explanation": "Equal Earth is an equal-area projection, so relative sizes are right. Mercator swells land far from the Equator, although Africa is really about 14 times larger than Greenland.",
+   "lo": "LO1",
+   "concept": "Mercator projection trade-off",
+   "tag": "Physical · maps"
+  },
+  {
+   "id": "q4",
+   "q": "Yemen is on the eastern shore of Bab-el-Mandeb. Which two countries face it on the western shore?",
+   "options": [
+    "Iran and Oman",
+    "Djibouti and Eritrea",
+    "Egypt and Sudan",
+    "Kenya and Somalia"
+   ],
+   "answer": 1,
+   "explanation": "Djibouti and Eritrea, in the Horn of Africa, hold the western side. Iran and Oman are the pair at Hormuz, on the other side of Arabia.",
+   "lo": "LO1",
+   "concept": "Bab-el-Mandeb location",
+   "tag": "Physical · map"
+  },
+  {
+   "id": "q5",
+   "q": "Suez becomes unsafe for a container ship sailing from Shenzhen to Rotterdam. What is the most likely result?",
+   "options": [
+    "The cargo is stranded, because there is no other sea route",
+    "The ship goes through Hormuz instead and saves time",
+    "The ship rounds the Cape of Good Hope and takes about ten days longer",
+    "The ship uses the Bosporus to reach the Atlantic"
+   ],
+   "answer": 2,
+   "explanation": "Suez is a shortcut with a detour. UNCTAD put the trip at about 31 days via Suez and 41 via the Cape. Hormuz and the Bosporus both lead into enclosed seas.",
+   "lo": "LO1",
+   "concept": "Shortcut vs dead-end chokepoints",
+   "tag": "Physical · cause and effect"
+  },
+  {
+   "id": "q6",
+   "q": "A tanker has left the Persian Gulf and crossed the Indian Ocean on the shortest usual route to Japan. Which strait takes it into the South China Sea?",
+   "options": [
+    "Strait of Malacca",
+    "Strait of Gibraltar",
+    "Bab-el-Mandeb",
+    "Dardanelles"
+   ],
+   "answer": 0,
+   "explanation": "Malacca, between the Malay Peninsula and Sumatra, joins the Indian Ocean to the South China Sea. The US EIA counted 23.2 million barrels a day through it in early 2025, more than through Hormuz.",
+   "lo": "LO1",
+   "concept": "Strait of Malacca location",
+   "tag": "Physical · map"
+  },
+  {
+   "id": "q7",
+   "q": "Which list gives the five permanent members of the UN Security Council?",
+   "options": [
+    "China, Germany, Russia, the UK, the US",
+    "China, France, Russia, the UK, the US",
+    "France, India, Russia, the UK, the US",
+    "China, France, Japan, Russia, the US"
+   ],
+   "answer": 1,
+   "explanation": "China, France, Russia, the UK and the US are the P5, and each holds a veto. Germany, India and Japan have sought permanent seats but do not have them.",
+   "lo": "LO2",
+   "concept": "UN Security Council P5",
+   "tag": "Political · UN"
+  },
+  {
+   "id": "q8",
+   "q": "A substantive Security Council draft gets 8 votes in favour, none against and 7 abstentions. What happens?",
+   "options": [
+    "It passes, because nobody voted against",
+    "It passes, because abstentions do not count",
+    "It is sent to NATO for a decision",
+    "It fails, because it has fewer than nine votes in favour"
+   ],
+   "answer": 3,
+   "explanation": "There are two tests: at least nine votes in favour, and no vote against from a permanent member. This draft passes the second test but fails the first.",
+   "lo": "LO2",
+   "concept": "UN Security Council voting",
+   "tag": "Political · UN"
+  },
+  {
+   "id": "q9",
+   "q": "Which of these countries is in the EU but NOT in NATO?",
+   "options": [
+    "Norway",
+    "Ireland",
+    "Türkiye",
+    "Iceland"
+   ],
+   "answer": 1,
+   "explanation": "Ireland is one of four, with Austria, Cyprus and Malta. Norway, Türkiye and Iceland are the reverse: in NATO but not in the EU.",
+   "lo": "LO2",
+   "concept": "NATO vs EU membership",
+   "tag": "Political · membership"
+  },
+  {
+   "id": "q10",
+   "q": "Which country lies directly north of Ukraine and is in neither NATO nor the EU?",
+   "options": [
+    "Belarus",
+    "Poland",
+    "Moldova",
+    "Lithuania"
+   ],
+   "answer": 0,
+   "explanation": "Belarus sits on Ukraine's northern border. Moldova is also in neither club but lies to the southwest. Poland is in both and lies to the west, and Lithuania does not border Ukraine.",
+   "lo": "LO2",
+   "concept": "Ukraine's neighbours",
+   "tag": "Political · map"
+  },
+  {
+   "id": "q11",
+   "q": "Under NATO's Article 5, what must each ally do when another ally suffers an armed attack?",
+   "options": [
+    "Send troops within 48 hours",
+    "Wait for UN Security Council permission",
+    "Declare war on the attacker",
+    "Take the action it deems necessary, which may or may not be military"
+   ],
+   "answer": 3,
+   "explanation": "An attack on one is treated as an attack on all, but each ally chooses its own response. Article 5 has been invoked once, after the 9/11 attacks.",
+   "lo": "LO2",
+   "concept": "NATO Article 5",
+   "tag": "Political · NATO"
+  },
+  {
+   "id": "q12",
+   "q": "Why will the UN start 2027 under a caretaker Secretary-General?",
+   "options": [
+    "The General Assembly abolished the permanent post",
+    "António Guterres resigned in the middle of his term",
+    "The Security Council had not agreed on a successor to recommend",
+    "The UN Charter requires a two-month gap between leaders"
+   ],
+   "answer": 2,
+   "explanation": "The Assembly appoints the Secretary-General, but only on the Council's recommendation, and the Council was deadlocked. Catherine Pollard of Guyana serves from 1 January to 28 February.",
+   "lo": "LO2",
+   "concept": "How the UN Secretary-General is chosen",
+   "tag": "Political · current events"
+  },
+  {
+   "id": "q13",
+   "q": "The Suez Canal was shut from 1967 to 1975. How did shipping adapt?",
+   "options": [
+    "Oil trade with Europe stopped",
+    "Ships crossed the Arctic instead",
+    "Ships rounded the Cape, which encouraged much larger tankers",
+    "Tankers moved to the Panama Canal to reach Europe from the Gulf"
+   ],
+   "answer": 2,
+   "explanation": "On the longer Cape route, bigger ships cut the cost per barrel. The wider lesson is that trade redesigns itself around a long closure.",
+   "lo": "LO3",
+   "concept": "Suez closure 1967–75",
+   "tag": "Issues · cause and effect"
+  },
+  {
+   "id": "q14",
+   "q": "In 2024 Türkiye refused passage to two minehunters that Britain had given Ukraine. Which rule did it apply?",
+   "options": [
+    "NATO's Article 5",
+    "A UN Security Council resolution",
+    "EU sanctions law",
+    "The 1936 Montreux Convention"
+   ],
+   "answer": 3,
+   "explanation": "Montreux lets Türkiye close the Bosporus and Dardanelles to the warships of countries at war. It had already applied the rule to Russia, so it bound both sides.",
+   "lo": "LO3",
+   "concept": "Montreux Convention",
+   "tag": "Issues · rules"
+  },
+  {
+   "id": "q15",
+   "q": "How does the United States answer Iran's claim that transit passage through Hormuz is only for UNCLOS parties?",
+   "options": [
+    "It says it ratified UNCLOS, so the right applies to its ships",
+    "It says transit passage is customary law that binds every state",
+    "It says Oman alone decides who may pass",
+    "It says the Montreux Convention covers Hormuz"
+   ],
+   "answer": 1,
+   "explanation": "Neither country has ratified UNCLOS. The US says the rule binds everyone as customary law, while Iran says it is a treaty bargain for parties and that it has consistently objected.",
+   "lo": "LO3",
+   "concept": "Transit passage dispute",
+   "tag": "Issues · who argues what"
+  },
+  {
+   "id": "q16",
+   "q": "Saudi crude is piped to Yanbu and then shipped to Rotterdam by the shortest sea route. Which chokepoint does the ship use to leave the Red Sea?",
+   "options": [
+    "Suez Canal",
+    "Strait of Hormuz",
+    "Bab-el-Mandeb",
+    "Strait of Malacca"
+   ],
+   "answer": 0,
+   "explanation": "Yanbu is on the Red Sea, and Europe is to the north, through Suez. Cargo for Asia turns south through Bab-el-Mandeb instead.",
+   "lo": "LO3",
+   "concept": "Hormuz bypass pipelines",
+   "tag": "Issues · map"
+  },
+  {
+   "id": "q17",
+   "q": "Which statement best describes the two overlapping blockades around Hormuz in late December 2026?",
+   "options": [
+    "The US blocks all Gulf oil, and Iran blocks only LNG",
+    "Oman closes the strait, and the UN closes Iran's ports",
+    "Iran restricts passage through the strait, and the US blocks ships serving Iranian ports",
+    "Saudi Arabia and Iran jointly close the strait to the US"
+   ],
+   "answer": 2,
+   "explanation": "Iran limits who may use the strait, and the US stops ships going to or from Iran. Iran says Hormuz reopens only once its conditions are met, while Washington presents its blockade as pressure on Tehran.",
+   "lo": "LO3",
+   "concept": "US and Iranian positions on Hormuz",
+   "tag": "Issues · who wants what"
+  },
+  {
+   "id": "q18",
+   "q": "Why can a Hormuz closure hurt chip factories thousands of kilometres away?",
+   "options": [
+    "Most finished chips are shipped through Hormuz",
+    "Qatar supplied about a third of the world's helium, which leaves by ship through Hormuz",
+    "Most chip factories are in the Persian Gulf",
+    "Chip factories run mainly on Iranian crude oil"
+   ],
+   "answer": 1,
+   "explanation": "Fabs use helium to control wafer temperature during etching. Qatar makes it alongside its liquefied natural gas, and both leave by sea through Hormuz.",
+   "lo": "LO3",
+   "concept": "Helium and Hormuz",
+   "tag": "Issues · supply chain"
+  },
+  {
+   "id": "q19",
+   "q": "Review: which city replaced Almaty as the capital of Kazakhstan in 1997?",
+   "options": [
+    "Tashkent",
+    "Bishkek",
+    "Ashgabat",
+    "Astana"
+   ],
+   "answer": 3,
+   "explanation": "Astana took over in 1997. It was called Nur-Sultan from 2019 to 2022. Tashkent, Bishkek and Ashgabat are the capitals of Uzbekistan, Kyrgyzstan and Turkmenistan.",
+   "lo": "REV",
+   "concept": "Kazakhstan capital",
+   "tag": "Review · baseline"
+  },
+  {
+   "id": "q20",
+   "q": "Review: which of these countries is NOT part of South America's \"lithium triangle\"?",
+   "options": [
+    "Peru",
+    "Bolivia",
+    "Chile",
+    "Argentina"
+   ],
+   "answer": 0,
+   "explanation": "The triangle is Argentina, Bolivia and Chile, whose salt flats meet in the high Andes. Peru borders Bolivia and Chile but is not one of the three.",
+   "lo": "REV",
+   "concept": "Lithium triangle",
+   "tag": "Review · baseline · map"
+  }
+ ]
+}
