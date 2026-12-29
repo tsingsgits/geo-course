@@ -1,0 +1,194 @@
+{
+ "id": "w02d1",
+ "kind": "lesson",
+ "week": 2,
+ "title": "Two walls and a funnel: how rock and water built North America",
+ "region": "North America",
+ "loLabel": "LO1 · Physical geography",
+ "intro": "<p>New week, new region. Last week was about narrow doors at sea. This week starts on land, with the shape of a continent and the rivers that decide what can be grown, mined, made and shipped.</p>",
+ "map": {
+  "center": [
+   42,
+   -88
+  ],
+  "zoom": 3,
+  "markers": [
+   {
+    "name": "Rocky Mountains",
+    "lat": 39.12,
+    "lng": -106.45,
+    "note": "39°N, 106°W. Mount Elbert, Colorado, the highest peak in the Rockies. The Colorado River rises in these mountains."
+   },
+   {
+    "name": "Lake Mead",
+    "lat": 36.02,
+    "lng": -114.74,
+    "note": "36°N, 115°W. Reservoir on the Colorado River behind Hoover Dam, on the Nevada–Arizona border."
+   },
+   {
+    "name": "New Orleans",
+    "lat": 29.95,
+    "lng": -90.07,
+    "note": "30°N, 90°W. Near the mouth of the Mississippi, where river barges meet ocean ships."
+   },
+   {
+    "name": "Montréal",
+    "lat": 45.5,
+    "lng": -73.55,
+    "note": "46°N, 74°W. On the St Lawrence, the link between the Great Lakes and the Atlantic."
+   },
+   {
+    "name": "Sudbury (Canadian Shield)",
+    "lat": 46.49,
+    "lng": -81.0,
+    "note": "46°N, 81°W. Nickel and copper mining centre on the ancient rock of the Shield."
+   },
+   {
+    "name": "Spruce Pine",
+    "lat": 35.91,
+    "lng": -82.06,
+    "note": "36°N, 82°W. Appalachian town in North Carolina that mines the purest natural quartz used in chipmaking."
+   },
+   {
+    "name": "Mexico City",
+    "lat": 19.43,
+    "lng": -99.13,
+    "note": "19°N, 99°W. High on the southern Mexican Plateau, between two Sierra Madre ranges."
+   },
+   {
+    "name": "Nuuk, Greenland",
+    "lat": 64.18,
+    "lng": -51.72,
+    "note": "64°N, 52°W. On the ice-free southwest coast. An ice sheet covers about 80% of the island."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n         Arctic Ocean\n              |     Greenland\n              |     (80% ice)\n WEST    Hudson Bay       EAST\n  |           |             |\nRockies   Canadian          |\n  |        Shield           |\n  |           |             |\n  |      Great Lakes --> Montreal\n  |           |        St Lawrence\nGreat         |             |\nPlains > Mississippi < Appalachians\n  |           |             |\nLake Mead     |        Spruce Pine\n(Colorado R.) |            36N\n  36N         |\n  |       New Orleans 30N\n  |           |\n  |     Gulf of Mexico\n  |\nMexican Plateau\nMexico City 19N\nSOUTH\n\nPlains tilt down from the Rockies.\nRivers run inward, then south.",
+ "lessonHtml": "<p>Picture North America as <b>two walls with a funnel between them</b>. A high young wall stands in the west, a low old wall in the east, and most US land between them drains to the Gulf of Mexico (the US government has called it the \"Gulf of America\" since 2025).</p>\n<h3>1. The two walls</h3>\n<p>The <b>Rockies</b> run north to south through western Canada and the US. They catch Pacific storms, so the land just east of them is dry. The <b>Appalachians</b>, in the east, are far older and worn down. Mexico repeats the pattern: the <b>Sierra Madre Occidental</b> (west) and <b>Oriental</b> (east) enclose a high plateau. Its southern part averages about 2,000 m, which keeps Mexico City mild although it lies in the tropics.</p>\n<p>No range runs east to west across the middle. Cold Arctic air can slide south and meet warm, wet Gulf air, which is why the central US gets so many violent storms.</p>\n<h3>2. The old rock in the north</h3>\n<p>The <b>Canadian Shield</b> curves around Hudson Bay and covers about half of Canada. Its rock is one to four billion years old. The soil is poor for farming, but the rock holds nickel, copper, gold, iron and uranium. So most Canadians live south of it: the <b>St Lawrence Lowlands</b> are under 2% of Canada's land, yet the most densely populated region, with Toronto and Montréal.</p>\n<p><b>Greenland</b> belongs to the same continent physically, though it is part of the Kingdom of Denmark. Ice covers about 80% of it, so people and mining projects cling to the coast.</p>\n<h3>3. The wet middle: a cheap highway</h3>\n<p>The <b>Mississippi</b> system drains about 40% of the continental US, including the flat, fertile Midwest. A dredged channel lets barges travel from Minneapolis to Baton Rouge, where ocean ships take over. About <b>60% of US grain exports</b> leave this way. Few countries have rich farmland and cheap water transport in the same place.</p>\n<p>To the northeast, the <b>Great Lakes</b> hold about 21% of the world's surface fresh water. They reach the Atlantic through the St Lawrence, but the Seaway's locks close each winter.</p>\n<h3>4. The dry west: a river that is over-promised</h3>\n<p>The <b>Colorado</b> starts as Rocky Mountain snow and flows southwest through desert to Mexico. Seven US states and Mexico share it. Two reservoirs store it: <b>Lake Powell</b> upstream and <b>Lake Mead</b> downstream. In August the US Interior Department said their combined storage was the lowest since before Powell began filling in 1963.</p>\n<p>The rules for sharing shortages expire on <b>31 December</b>. A federal plan for 2027 and 2028 cuts deliveries to Arizona, California and Nevada by 1.25 million acre-feet a year. Under the split those states have drafted, <b>Arizona takes 760,000</b>, California 440,000 and Nevada 50,000.</p>\n<p>Remember Panama from Week 1? It is the same lesson: <b>fresh water can be the bottleneck</b>, even far from any sea.</p>",
+ "keyFacts": [
+  "<b>Mississippi:</b> drains about 40% of the continental US, runs south to the Gulf, and carries about 60% of US grain exports.",
+  "<b>Canadian Shield:</b> ancient rock around Hudson Bay, about half of Canada. Rich in metals, poor for farming.",
+  "<b>Colorado River:</b> Rockies to Mexico, stored in Lake Powell (upstream) and Lake Mead (downstream), shared by seven US states and Mexico."
+ ],
+ "whyItMatters": "<p>Two spots on this map matter to every chip. <b>Spruce Pine</b>, in the Appalachians, supplies most of the world's ultra-pure quartz sand for crucibles, the pots in which silicon is melted before it becomes wafers. BloombergNEF put its share above 80%, and Hurricane Helene stopped mining there in September 2024. <b>Phoenix</b> is the other: local station KJZZ reports TSMC's site uses about 4.75 million gallons of city water a day and reuses about 65% of its cleaning water, with a plant due in 2028 to lift reuse to at least 90%. When you map a supplier, add two questions: <b>where does its rock come from, and where does its water come from?</b></p>",
+ "news": [
+  {
+   "date": "2026-12-23",
+   "title": "Colorado River: California agencies back temporary cuts as old rules run out",
+   "summary": "Reporting on votes held on 9 December, the paper says southern California's Metropolitan Water District approved a two-year sharing pact with Arizona and Nevada and will absorb 409,000 acre-feet a year. The pact is not final: Arizona's legislature still has to ratify it. Arizona and Nevada are also suing the Interior Department, which has asked the court to dismiss their compact claims.",
+   "source": "Lake Powell Chronicle",
+   "url": "https://lakepowellchronicle.com/stories/new-colorado-river-deals-bring-514b-tribal-water-push-temporary-cuts-and-new-rules-for-lake,134530"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Southern Canada's \"warm snow drought\"",
+   "summary": "University of Ottawa researchers found that 26 Canadian cities had 82% of normal precipitation but only 20% of normal snowfall by 9 December. Rain runs off at once, while snow stores water for spring and summer rivers, farms and hydropower.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/canadas-hidden-snow-drought-is-winter-disappearing-in-the-great-white-north-299149"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "Mississippi River facts",
+   "url": "https://nps.gov/miss/riverfacts.htm",
+   "source": "US National Park Service"
+  },
+  {
+   "title": "Great Lakes facts and figures",
+   "url": "https://www.epa.gov/greatlakes/great-lakes-facts-and-figures",
+   "source": "US EPA"
+  },
+  {
+   "title": "Physiographic regions of Canada",
+   "url": "https://thecanadianencyclopedia.ca/en/article/physiographic-regions",
+   "source": "The Canadian Encyclopedia"
+  },
+  {
+   "title": "Plans for 2027–2028 Colorado River operations (August 2026)",
+   "url": "https://www.doi.gov/pressreleases/interior-department-finalizes-plans-2027-2028-colorado-river-operations",
+   "source": "US Department of the Interior"
+  },
+  {
+   "title": "Chipmakers in Arizona use a lot of water (December 2026)",
+   "url": "https://www.kjzz.org/science/2026-12-07/chipmakers-in-arizona-use-a-lot-of-water-phoenix-area-cities-say-they-can-handle-it",
+   "source": "KJZZ"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "A barge loads grain at Minneapolis and follows the Mississippi all the way downstream. Which body of water does it reach?",
+   "options": [
+    "Hudson Bay",
+    "The Great Lakes",
+    "The Atlantic Ocean at Montréal",
+    "The Gulf of Mexico"
+   ],
+   "answer": 3,
+   "explanation": "The Mississippi flows south from Minnesota to the Gulf of Mexico below New Orleans. The Great Lakes drain the other way, through the St Lawrence to the Atlantic.",
+   "lo": "LO1",
+   "concept": "Mississippi River system",
+   "tag": "North America · map"
+  },
+  {
+   "id": "q2",
+   "q": "Why do so few people live on the Canadian Shield, although it covers about half of Canada?",
+   "options": [
+    "It is mostly high volcanic mountains",
+    "Its ancient rock has thin, poor soil for farming",
+    "It has no minerals or fresh water",
+    "It is covered by a permanent ice sheet"
+   ],
+   "answer": 1,
+   "explanation": "The Shield is old, hard rock with soil that is poor for farming, so settlement gathered to the south in the St Lawrence Lowlands. It is rich in metals such as nickel, copper and gold.",
+   "lo": "LO1",
+   "concept": "Canadian Shield",
+   "tag": "North America · cause and effect"
+  },
+  {
+   "id": "q3",
+   "q": "Under the draft split for 2027 and 2028, which state takes the largest cut in Colorado River water?",
+   "options": [
+    "Arizona",
+    "Nevada",
+    "California",
+    "Texas"
+   ],
+   "answer": 0,
+   "explanation": "Arizona would give up 760,000 acre-feet a year, against 440,000 for California and 50,000 for Nevada. Texas is not one of the seven Colorado River states.",
+   "lo": "LO1",
+   "concept": "Colorado River sharing",
+   "tag": "North America · water"
+  },
+  {
+   "id": "q4",
+   "q": "A long shutdown at the mines of Spruce Pine, North Carolina, would most directly threaten which step in chipmaking?",
+   "options": [
+    "Cooling wafers with helium during etching",
+    "Refining copper for circuit boards",
+    "Packaging finished chips in resin",
+    "Melting silicon in quartz crucibles to grow ingots"
+   ],
+   "answer": 3,
+   "explanation": "Spruce Pine supplies most of the ultra-pure quartz sand used for crucibles, which hold molten silicon. Helium is the Qatar and Hormuz risk from Week 1.",
+   "lo": "LO1",
+   "concept": "Spruce Pine high-purity quartz",
+   "tag": "North America · supply chain"
+  },
+  {
+   "id": "q5",
+   "q": "Review: a container ship sails from Shanghai to Houston through the Panama Canal. Why can a drought in Panama limit how much it carries?",
+   "options": [
+    "Drought lowers the level of the Pacific Ocean",
+    "The canal is a sea-level channel that silts up in dry years",
+    "The locks are filled from Gatun Lake, so low rainfall can mean shallower draft limits",
+    "Dry years close the port of Houston"
+   ],
+   "answer": 2,
+   "explanation": "Ships are lifted by locks that use fresh water from Gatun Lake. When the lake is low, the canal authority cuts the permitted draft or the number of transits, so ships carry less or wait.",
+   "lo": "REV",
+   "concept": "Panama Canal water dependency",
+   "tag": "Review · baseline · cause and effect"
+  }
+ ]
+}
