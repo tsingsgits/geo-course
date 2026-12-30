@@ -1,0 +1,194 @@
+{
+ "id": "w02d2",
+ "kind": "lesson",
+ "week": 2,
+ "title": "Three federations and one big island: who governs North America, and which lines are disputed",
+ "region": "North America",
+ "loLabel": "LO2 · Political map",
+ "intro": "<p>Yesterday you drew the rock and the rivers. Today you draw the lines people put on top: three large countries, one self-governing island, two long land borders and a few Arctic lines that are still argued over.</p>",
+ "map": {
+  "center": [
+   52,
+   -92
+  ],
+  "zoom": 2,
+  "markers": [
+   {
+    "name": "Ottawa",
+    "lat": 45.42,
+    "lng": -75.7,
+    "note": "45°N, 76°W. Capital of Canada, on the Ontario–Quebec line. The largest city is Toronto."
+   },
+   {
+    "name": "Washington, DC",
+    "lat": 38.9,
+    "lng": -77.04,
+    "note": "39°N, 77°W. Capital of the United States. The largest city is New York."
+   },
+   {
+    "name": "Mexico City",
+    "lat": 19.43,
+    "lng": -99.13,
+    "note": "19°N, 99°W. Capital and largest city of Mexico."
+   },
+   {
+    "name": "Nuuk",
+    "lat": 64.18,
+    "lng": -51.72,
+    "note": "64°N, 52°W. Capital of Greenland, which governs itself within the Kingdom of Denmark."
+   },
+   {
+    "name": "Laredo, Texas",
+    "lat": 27.51,
+    "lng": -99.51,
+    "note": "28°N, 100°W. On the Rio Grande. The top US trade gateway by value in July 2026."
+   },
+   {
+    "name": "Beaufort Sea wedge",
+    "lat": 70.8,
+    "lng": -139.5,
+    "note": "About 71°N, 140°W. Sea area north of Alaska and Yukon claimed by both the US and Canada."
+   },
+   {
+    "name": "Hans Island (Tartupaluk)",
+    "lat": 80.83,
+    "lng": -66.46,
+    "note": "81°N, 66°W. Canada and the Kingdom of Denmark agreed in 2022 to split it."
+   },
+   {
+    "name": "Pituffik Space Base",
+    "lat": 76.53,
+    "lng": -68.7,
+    "note": "77°N, 69°W. The only active US base in Greenland, formerly Thule."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n        Arctic Ocean\n Beaufort Sea      Hans Island\n (US-Canada        (Canada-Denmark,\n  wedge)            split 2022)\n     |                   |\nWEST |                   |     EAST\nAlaska | Yukon       Greenland\n(US)   | (Canada)    Nuuk 64N\n     |                   |\n     |    CANADA         |\n     |    Ottawa 45N ----+\n     |        |\n==== 49N line === Great Lakes ====\n     |        |\n     |   UNITED STATES\n     |   Washington 39N\n     |        |\nPacific --desert-- Rio Grande > Gulf\n     |        |\n     |     MEXICO\n     |   Mexico City 19N\n     |        |\n     |   Guatemala, Belize\nSOUTH\n\nTwo land borders carry the trade.\nThe open disputes are in the Arctic.",
+ "lessonHtml": "<p>North America's core is simple to draw: <b>three federations stacked north to south, with one self-governing island to the northeast</b>. In a federation, power is split between a national government and its regions, so a national deal can still run into a province or state.</p>\n<h3>1. Who governs what</h3>\n<ul><li><b>Canada:</b> 10 provinces and 3 territories. Capital <b>Ottawa</b>, not Toronto. Prime Minister Mark Carney leads the government; King Charles III is head of state.</li>\n<li><b>United States:</b> 50 states plus Washington, DC. President Donald Trump.</li>\n<li><b>Mexico:</b> 31 states plus <b>Mexico City</b>. President Claudia Sheinbaum.</li>\n<li><b>Greenland:</b> part of the Kingdom of Denmark. Capital <b>Nuuk</b>. Prime Minister Jens-Frederik Nielsen.</li></ul>\n<p>Greenland is the odd one. Since 2009 it has run most home affairs, including its minerals, while Denmark keeps foreign policy, defence and money. It is covered by NATO through Denmark, but it left the EU's predecessor in 1985. Independence would need talks with Denmark, a referendum in Greenland and the consent of both parliaments.</p>\n<h3>2. Two long borders</h3>\n<p>The <b>US–Canada</b> border runs 8,891 km, including 2,475 km along Alaska. In the west it follows the <b>49th parallel</b>; in the east it runs through the Great Lakes.</p>\n<p>The <b>US–Mexico</b> border runs 3,145 km. From the Pacific it crosses desert, then follows the <b>Rio Grande</b> for about 2,020 km to the Gulf. Four US states touch it: California, Arizona, New Mexico and Texas.</p>\n<h3>3. The lines still argued over</h3>\n<ul><li><b>Beaufort Sea:</b> Canada extends the Alaska–Yukon land border straight north. The US draws a line based on distance from each coast. The overlap is a wedge of about 21,000 km².</li>\n<li><b>Northwest Passage:</b> Canada says these are its internal waters. The US says it is an international strait. Under a 1988 agreement, US icebreakers ask for Canada's consent and neither side gives up its position. Remember transit passage at Hormuz from Week 1? It is the same legal question.</li>\n<li><b>Hans Island:</b> settled on paper. In 2022 Canada and the Kingdom of Denmark agreed to split it.</li></ul>\n<h3>4. The clubs</h3>\n<p><b>NATO</b> covers the US, Canada and Greenland. <b>NORAD</b>, the joint air-warning command, is US and Canada only. Mexico is in neither.</p>\n<p><b>USMCA</b> is the trade pact joining all three countries. At its review on 1 July 2026, Canada and Mexico backed a 16-year extension and the US declined. The pact stays in force, but it now faces yearly reviews and ends in 2036 unless all three agree to extend it.</p>\n<h3>5. Could the map change?</h3>\n<p>In October's referendum, <b>74.95%</b> of Alberta voters chose to stay in Canada. In Quebec, the Parti Québécois won a minority government and promises a later independence vote. In September the US, Denmark and Greenland signed a defence agreement that recognises Danish sovereignty and Greenlanders' right to self-determination. Friday's lesson covers how that crisis began.</p>",
+ "keyFacts": [
+  "<b>Capitals:</b> Ottawa, Washington, Mexico City, and Nuuk for Greenland. Only Ottawa and Washington are not their country's largest city.",
+  "<b>Borders:</b> US–Canada 8,891 km (49th parallel and Great Lakes); US–Mexico 3,145 km (desert, then the Rio Grande).",
+  "<b>Clubs:</b> USMCA has all three countries, NORAD only the US and Canada, and NATO the US, Canada and Denmark with Greenland."
+ ],
+ "whyItMatters": "<p>In July 2026 Mexico was the top US trading partner, with <b>$94.8 billion</b> of trade in one month. Canada was second with about $62.8 billion and China third with $36.8 billion. <b>Laredo</b>, a river crossing, handled more trade by value than the Port of Los Angeles. For a hardware buyer, a part's <b>USMCA origin status</b> can decide its duty: goods that qualify avoid the 10% duty the US put on other Mexican and Canadian goods in July, though steel, aluminium, vehicles and a list of Canadian goods face separate tariffs. Ask suppliers for origin paperwork, not only a country name.</p>",
+ "news": [
+  {
+   "date": "2026-12-28",
+   "title": "50% US tariff on Canadian cars is due on 1 January, with no order signed",
+   "summary": "President Trump said in August that the rate on Canadian vehicles would double from 25% on New Year's Day. Quartz reported on 28 December that no formal order had been issued. The US ambassador has said the date could move if talks progress, and Prime Minister Carney says a deal may come after the new year.",
+   "source": "Quartz",
+   "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Greenland's leader says he turned down four requests to talk to Trump",
+   "summary": "Jens-Frederik Nielsen told the Danish newspaper Politiken that he refused the calls during the crisis over Greenland because foreign policy had to go through the proper channels. He first spoke with Trump when the defence agreement was signed.",
+   "source": "The Copenhagen Post",
+   "url": "https://cphpost.dk/2026-12-28/news/round-up/greenlands-leader-turned-down-talks-with-trump-four-times-during-crisis/"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "Timeline: US–Canada relations, 1908 to 2026",
+   "url": "https://www.cfr.org/timeline/us-canada-relations",
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "title": "Greenland's self-government, explained",
+   "url": "https://english.stm.dk/the-prime-ministers-office/the-unity-of-the-realm/greenland/",
+   "source": "Danish Prime Minister's Office"
+  },
+  {
+   "title": "Making sense of the 2026 US–Greenland–Denmark defense agreement",
+   "url": "https://www.belfercenter.org/2026-us-greenland-defense-agreement-explained",
+   "source": "Harvard Belfer Center"
+  },
+  {
+   "title": "Facts about the US–Canada boundary",
+   "url": "https://internationalboundarycommission.org/en/the-boundary-and-you/interesting-facts.php",
+   "source": "International Boundary Commission"
+  },
+  {
+   "title": "The legal status of the Northwest Passage",
+   "url": "https://www.law.georgetown.edu/international-law-journal/blog/agree-to-disagree-revisiting-the-legal-status-of-canadas-northwest-passage-claim/",
+   "source": "Georgetown Journal of International Law"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "The US and Canada both claim a wedge of sea just north of the Alaska–Yukon land border. Which sea is it in?",
+   "options": [
+    "Hudson Bay",
+    "The Bering Sea",
+    "The Beaufort Sea",
+    "Baffin Bay"
+   ],
+   "answer": 2,
+   "explanation": "The Beaufort Sea lies north of Alaska and Yukon. Canada extends the land border straight north, while the US uses a line based on distance from each coast.",
+   "lo": "LO2",
+   "concept": "Beaufort Sea dispute",
+   "tag": "North America · map"
+  },
+  {
+   "id": "q2",
+   "q": "You follow the US–Mexico border from the Pacific to the Gulf. Which pair of states do you reach last?",
+   "options": [
+    "Texas and Tamaulipas",
+    "Arizona and Sonora",
+    "California and Baja California",
+    "New Mexico and Chihuahua"
+   ],
+   "answer": 0,
+   "explanation": "The border ends where the Rio Grande meets the Gulf, between Texas and Tamaulipas. From west to east, the US states are California, Arizona, New Mexico and Texas.",
+   "lo": "LO2",
+   "concept": "US–Mexico border",
+   "tag": "North America · map"
+  },
+  {
+   "id": "q3",
+   "q": "Which statement describes Greenland's political status today?",
+   "options": [
+    "An independent state that belongs to the EU",
+    "Self-governing within the Kingdom of Denmark, which keeps defence and foreign policy",
+    "A Canadian territory with its own parliament",
+    "A US territory leased from Denmark"
+   ],
+   "answer": 1,
+   "explanation": "Greenland has had self-government since 2009 and controls its minerals, but defence, foreign policy and currency stay with Denmark. It left the EU's predecessor in 1985.",
+   "lo": "LO2",
+   "concept": "Greenland political status",
+   "tag": "North America · status"
+  },
+  {
+   "id": "q4",
+   "q": "What followed when the US declined to extend USMCA at the July 2026 review?",
+   "options": [
+    "The pact ended at once",
+    "Mexico left and the pact became US–Canada only",
+    "The pact was renewed automatically for 16 years",
+    "The pact stayed in force, with yearly reviews and a 2036 end date unless extended"
+   ],
+   "answer": 3,
+   "explanation": "Without agreement from all three countries, the pact moves to annual joint reviews. It expires in 2036 unless all three confirm a new 16-year term.",
+   "lo": "LO2",
+   "concept": "USMCA review",
+   "tag": "North America · institutions"
+  },
+  {
+   "id": "q5",
+   "q": "Review: Kazakhstan, like Canada, has a capital that is not its largest city. Which pair gives the capital first, then the largest city?",
+   "options": [
+    "Almaty, then Astana",
+    "Astana, then Almaty",
+    "Tashkent, then Samarkand",
+    "Bishkek, then Osh"
+   ],
+   "answer": 1,
+   "explanation": "Astana has been the capital since 1997, when the government moved north from Almaty, which is still the largest city. Tashkent is in Uzbekistan and Bishkek in Kyrgyzstan.",
+   "lo": "REV",
+   "concept": "Kazakhstan capital",
+   "tag": "Review · baseline · capitals"
+  }
+ ]
+}
