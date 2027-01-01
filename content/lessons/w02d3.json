@@ -1,0 +1,188 @@
+{
+ "id": "w02d3",
+ "kind": "lesson",
+ "week": 2,
+ "title": "Bases, car parts and a border: the old bargains behind North America's new fights",
+ "region": "North America",
+ "loLabel": "LO3 · Geopolitical issues: history and drivers",
+ "intro": "<p>On Wednesday you drew the lines. Today you find out why they are under strain. Each of this year's three big arguments, over Greenland, tariffs and cartels, grows out of a much older bargain.</p>",
+ "map": {
+  "center": [
+   48,
+   -65
+  ],
+  "zoom": 2,
+  "markers": [
+   {
+    "name": "Pituffik Space Base",
+    "lat": 76.53,
+    "lng": -68.7,
+    "note": "77°N, 69°W. Formerly Thule. Its radar watches for missiles coming over the Arctic."
+   },
+   {
+    "name": "Mestersvig",
+    "lat": 72.24,
+    "lng": -23.9,
+    "note": "72°N, 24°W. Named in the 2026 agreement as a possible new US defence area."
+   },
+   {
+    "name": "Narsarsuaq",
+    "lat": 61.16,
+    "lng": -45.43,
+    "note": "61°N, 45°W. Southern Greenland. Also named as a possible new US defence area."
+   },
+   {
+    "name": "Iceland, middle of the GIUK gap",
+    "lat": 64.96,
+    "lng": -19.0,
+    "note": "65°N, 19°W. The gap runs Greenland, Iceland, UK. Ships and submarines use it to pass between Arctic waters and the Atlantic."
+   },
+   {
+    "name": "Windsor–Detroit",
+    "lat": 42.32,
+    "lng": -83.04,
+    "note": "42°N, 83°W. The heart of the shared US–Canada car industry."
+   },
+   {
+    "name": "El Paso–Ciudad Juárez",
+    "lat": 31.76,
+    "lng": -106.49,
+    "note": "32°N, 106°W. Where the land border from the west meets the Rio Grande."
+   },
+   {
+    "name": "Guadalupe Hidalgo, Mexico City",
+    "lat": 19.48,
+    "lng": -99.12,
+    "note": "19°N, 99°W. Where the 1848 treaty was signed."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n          Arctic Ocean\n              |\n Pituffik 77N (US base)\n   GREENLAND --- Mestersvig 72N\n   |      \\\n   |       GIUK gap > Iceland > UK\n   |       (door to the Atlantic)\n Narsarsuaq 61N\n   |\nWEST ------------------------- EAST\n   |\n CANADA\n === Windsor | Detroit ===\n   (car parts cross both ways)\n UNITED STATES\n === El Paso | Ciudad Juarez ===\n   (line set in 1848, south of\n    land that was once Mexico's)\n MEXICO\n   |\nSOUTH\n\nTop: a fight about bases.\nMiddle: a fight about cars.\nBottom: a fight about sovereignty.",
+ "lessonHtml": "<p>Here is the pattern to look for: <b>the US wants something from a neighbour, a bargain is struck, and later one side wants new terms</b>. It has happened three times in North America, over bases, factories and a border.</p>\n<h3>1. Greenland: the base bargain</h3>\n<p>US interest is old. Secretary of State William Seward looked at buying Greenland in the 1860s. In <b>1946</b> the US offered Denmark <b>$100 million in gold</b>, and Denmark refused.</p>\n<p>What the US got was access. After Germany occupied Denmark in 1940, Denmark's ambassador in Washington signed a 1941 deal letting US forces in. The <b>1951 defence agreement</b> made that lasting: the US could run bases, and it recognised Danish sovereignty. Thule, now Pituffik, held 10,000 troops at its Cold War peak.</p>\n<p><b>The driver is location.</b> Missiles between Russia and the US would fly over the Arctic, and Greenland is one side of the <b>GIUK gap</b> (Greenland, Iceland, UK), the sea door between Arctic waters and the Atlantic.</p>\n<p>In January 2026 President Trump announced a 10% tariff on eight European countries that opposed US control of Greenland, then dropped it four days later. Washington argues it needs Greenland for its security. Denmark and Greenland answered that sovereignty was not for sale. In <b>September 2026</b> the three signed an update to the 1951 deal. It gives the US more room to expand bases, and recognises Danish sovereignty and Greenlanders' right to self-determination.</p>\n<h3>2. Canada and Mexico: the factory bargain</h3>\n<ul><li><b>1965:</b> the Auto Pact ends most US–Canada tariffs on cars and parts.</li>\n<li><b>1994:</b> NAFTA adds Mexico. Regional trade grows from about $290 billion in 1993 to over $1 trillion in 2016.</li>\n<li><b>2020:</b> USMCA replaces it. A car now needs 75% North American content to cross duty-free, up from 62.5%.</li></ul>\n<p>Supporters say shared factories helped the region compete with China. Critics say they cost US jobs: the US car sector has lost about 350,000 since 1994, while Mexico's grew from 120,000 to 550,000. Economists disagree on how much of that NAFTA caused.</p>\n<p>In 2025 the US imposed new tariffs, citing fentanyl and migration, then national security. In <b>February 2026</b> the Supreme Court struck down those based on emergency powers. Those under <b>Section 232</b>, the national-security law, survived. They cover steel, aluminium and cars, which is why those goods are at the centre of the fight now.</p>\n<h3>3. Mexico: the sovereignty bargain</h3>\n<p>In the <b>1848 Treaty of Guadalupe Hidalgo</b>, which ended a war with the US, Mexico gave up <b>55% of its territory</b>, including California, for $15 million. That memory helps explain why US talk of acting on Mexican soil is so sensitive. Washington says cartels are a security threat it must confront. President Sheinbaum offers \"coordination without subordination\": shared work, but no foreign command.</p>\n<h3>The thread</h3>\n<p>Compare Suez from Week 1. Control of a place and <b>access</b> to it are different things, and most bargains trade one for the other.</p>",
+ "keyFacts": [
+  "<b>1951:</b> the US–Denmark defence agreement gave the US bases in Greenland and recognised Danish sovereignty. It was updated in September 2026.",
+  "<b>1965, 1994, 2020:</b> Auto Pact, NAFTA, USMCA. Each set the rules for building things across North American borders.",
+  "<b>1848:</b> Mexico ceded 55% of its territory to the US in the Treaty of Guadalupe Hidalgo."
+ ],
+ "whyItMatters": "<p>A car part can cross North American borders <b>six to eight times</b> before the vehicle is finished, according to CSIS, so a border tariff can hit one supply chain more than once. Under the newest US order, qualifying vehicles pay only on their <b>non-US content</b>, and US-made semiconductors and US-smelted aluminium and copper can count as US content in parts. Traceable origin data is now worth money. Greenland matters for a slower reason: it ranks eighth in the world for <b>rare earth reserves</b>, about 1.5 million tons, but CSIS says none has ever been mined there. The island has about 93 miles of road, and China leads in processing. Reserves are not supply.</p>",
+ "news": [
+  {
+   "date": "2026-12-31",
+   "title": "Trump sets Canadian car tariff at 35%, not 50%, with no start date yet",
+   "summary": "A proclamation signed on New Year's Eve raises the rate on Canadian passenger vehicles and core parts from 25% to 35%. It starts on a date to be named in a Federal Register notice, which had not been published on Thursday. Prime Minister Carney called it \"entirely unjustified\"; Trump wrote that the two sides are \"getting close\" to a deal. This updates Wednesday's news item, which expected 50% today.",
+   "source": "Canada News Media",
+   "url": "https://canadanewsmedia.ca/trump-35-per-cent-auto-tariff-canada-start-date"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Sheinbaum answers Trump on cartels: \"coordination without subordination\"",
+   "summary": "On 28 December Trump said cartels control Mexico and that the US would begin acting against drug trafficking on land, without saying where. Sheinbaum said she had no sign of a US intervention, and that Mexico already works closely with Washington while keeping its sovereignty.",
+   "source": "El Heraldo de México",
+   "url": "https://www.heraldousa.com/mexico-en/2026/12/29/sheinbaum-responds-to-trumps-remarks-on-mexicos-problems-108448.html"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "The 1951 agreement that allows a US military presence in Greenland",
+   "url": "https://www.history.com/articles/1951-agreement-that-allows-us-military-presence-in-greenland",
+   "source": "History.com"
+  },
+  {
+   "title": "Greenland, rare earths, and Arctic security",
+   "url": "https://www.csis.org/analysis/greenland-rare-earths-and-arctic-security",
+   "source": "CSIS"
+  },
+  {
+   "title": "NAFTA's economic impact",
+   "url": "https://www.cfr.org/backgrounders/naftas-economic-impact",
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "title": "Treaty of Guadalupe Hidalgo (1848)",
+   "url": "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo",
+   "source": "US National Archives"
+  },
+  {
+   "title": "US–Canada tariffs: timeline of key dates",
+   "url": "https://www.blakes.com/insights/us-canada-tariffs-timeline-of-key-dates-and-documents/",
+   "source": "Blakes"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "A submarine sails from Arctic waters into the open Atlantic through the GIUK gap. Which land forms the western side of the gap?",
+   "options": [
+    "Norway",
+    "Greenland",
+    "Svalbard",
+    "Newfoundland"
+   ],
+   "answer": 1,
+   "explanation": "GIUK stands for Greenland, Iceland, UK, listed from west to east. That position is one reason the US and NATO care about Greenland.",
+   "lo": "LO3",
+   "concept": "GIUK gap",
+   "tag": "North America · map"
+  },
+  {
+   "id": "q2",
+   "q": "What did the 1951 US–Denmark agreement do?",
+   "options": [
+    "Sold Greenland to the US for $100 million",
+    "Made Greenland independent under NATO protection",
+    "Closed all US bases in Greenland after the war",
+    "Let the US run bases in Greenland while recognising Danish sovereignty"
+   ],
+   "answer": 3,
+   "explanation": "The US gained access, not ownership. The $100 million offer was made in 1946, and Denmark refused it.",
+   "lo": "LO3",
+   "concept": "1951 Greenland defence agreement",
+   "tag": "North America · history"
+  },
+  {
+   "id": "q3",
+   "q": "Why did US tariffs on Canadian cars and steel survive the Supreme Court's February 2026 ruling?",
+   "options": [
+    "They rest on Section 232, a national-security law, not on emergency powers",
+    "Canada had agreed to them in USMCA",
+    "The Court ruled that it cannot review any tariff",
+    "Congress passed a new law to restore them"
+   ],
+   "answer": 0,
+   "explanation": "The Court struck down tariffs based on emergency powers. Section 232 tariffs have a separate legal basis, so they stayed in place.",
+   "lo": "LO3",
+   "concept": "Section 232 tariffs",
+   "tag": "North America · cause and effect"
+  },
+  {
+   "id": "q4",
+   "q": "Which event helps explain why Mexico is so sensitive about US forces acting on its soil?",
+   "options": [
+    "The 1965 Auto Pact",
+    "The 1994 launch of NAFTA",
+    "The 1848 treaty in which it ceded 55% of its territory",
+    "The 1941 Greenland defence deal"
+   ],
+   "answer": 2,
+   "explanation": "The Treaty of Guadalupe Hidalgo ended a war with the US and transferred land including California, Nevada and Utah. Sovereignty has been a core theme in Mexican politics since.",
+   "lo": "LO3",
+   "concept": "Treaty of Guadalupe Hidalgo",
+   "tag": "North America · history"
+  },
+  {
+   "id": "q5",
+   "q": "Review: from rare earths to another battery-and-electronics mineral. Which country in South America's lithium triangle has no coastline?",
+   "options": [
+    "Chile",
+    "Argentina",
+    "Peru",
+    "Bolivia"
+   ],
+   "answer": 3,
+   "explanation": "The triangle is Chile, Argentina and Bolivia. Bolivia is landlocked, so its exports must cross a neighbour. Peru borders the area but is not part of the triangle.",
+   "lo": "REV",
+   "concept": "Lithium triangle",
+   "tag": "Review · baseline · map"
+  }
+ ]
+}
