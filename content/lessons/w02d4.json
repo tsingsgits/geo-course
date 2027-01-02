@@ -1,0 +1,194 @@
+{
+ "id": "w02d4",
+ "kind": "lesson",
+ "week": 2,
+ "title": "The 35% question: inside the US–Canada car fight",
+ "region": "North America",
+ "loLabel": "LO3 · Geopolitical issues: current flashpoint",
+ "intro": "<p>Yesterday you saw the 1965 bargain that let car parts cross the border freely. On New Year's Eve that bargain took another hit. Today: what changed, who wants what, and what to watch next.</p>",
+ "map": {
+  "center": [
+   43.2,
+   -81
+  ],
+  "zoom": 6,
+  "markers": [
+   {
+    "name": "Detroit, Michigan",
+    "lat": 42.33,
+    "lng": -83.05,
+    "note": "42°N, 83°W. The busiest US–Canada border port for trucks."
+   },
+   {
+    "name": "Windsor, Ontario",
+    "lat": 42.29,
+    "lng": -83.0,
+    "note": "42°N, 83°W. Just south of Detroit across the river. Stellantis plant with about 6,400 workers."
+   },
+   {
+    "name": "Gordie Howe International Bridge",
+    "lat": 42.288,
+    "lng": -83.098,
+    "note": "Opened 27 July 2026. Built by Canada for C$6.4 billion."
+   },
+   {
+    "name": "Woodstock, Ontario",
+    "lat": 43.13,
+    "lng": -80.75,
+    "note": "43°N, 81°W. Toyota plant."
+   },
+   {
+    "name": "Cambridge, Ontario",
+    "lat": 43.36,
+    "lng": -80.31,
+    "note": "43°N, 80°W. Toyota plant."
+   },
+   {
+    "name": "Alliston, Ontario",
+    "lat": 44.15,
+    "lng": -79.87,
+    "note": "44°N, 80°W. Honda builds the CR-V and Civic here."
+   },
+   {
+    "name": "Brampton, Ontario",
+    "lat": 43.73,
+    "lng": -79.76,
+    "note": "44°N, 80°W. Stellantis plant, idle since 2023."
+   },
+   {
+    "name": "Oshawa, Ontario",
+    "lat": 43.9,
+    "lng": -78.85,
+    "note": "44°N, 79°W. General Motors plant."
+   }
+  ]
+ },
+ "mentalMap": "NORTH\n   Canadian Shield (few people)\n              |\n Lake Huron   |  Alliston 44N\n    |         |  (Honda)\n    |         |\nW   | Brampton--Toronto--Oshawa   E\n    |   Cambridge      |\n    |   Woodstock    Lake Ontario\n    |   (Toyota)\n DETROIT 42N (US)\n === Detroit River, 2 bridges ===\n WINDSOR 42N (Canada, Stellantis)\n    |\n Lake Erie\n    |\n Ohio (US)\nSOUTH\n\nOddity: Windsor, Canada, is\nSOUTH of Detroit, US.\nOne crossing, one car industry.",
+ "lessonHtml": "<p>Canada's car industry sits in one small place: <b>southern Ontario</b>, the wedge of land between Lakes Huron, Erie and Ontario. It is the same crowded lowland you met on Tuesday, and it points straight at Detroit.</p>\n<h3>1. What just changed</h3>\n<p>On 31 December President Trump signed an order raising the US tariff on Canadian passenger cars from <b>25% to 35%</b>. Trucks are left out. Two details matter more than the headline:</p>\n<ul><li><b>It taxes only part of the car.</b> If a vehicle qualifies under USMCA, the tariff applies to its <b>non-US content</b>. About half of a typical Canadian-built car is US content, so the real rate goes from about 12.5% to 17.5%.</li>\n<li><b>Parts lose their shield.</b> Core parts that met USMCA rules, such as engines, used to enter free. They will now pay 35% on their non-US content.</li></ul>\n<p>It had not started when this was written. It begins within a week of a notice in the Federal Register, and none had been reported by Friday.</p>\n<h3>2. How they got here</h3>\n<ul><li><b>April 2025:</b> the US puts 25% on imported cars. Canada answers with 25% on US-made cars.</li>\n<li><b>22 August 2026:</b> talks collapse at the deadline, and 50% US tariffs hit about $20 billion of other Canadian goods.</li>\n<li><b>8 September:</b> Canada's matching tariffs begin.</li>\n<li><b>29 September:</b> US import bans on some Canadian alcohol and dairy products were due to begin.</li></ul>\n<p>Each side says the other broke the August deal. Canada blamed \"last-minute changes\" by Washington. The US blamed \"new demands\" from Ottawa.</p>\n<h3>3. Who wants what</h3>\n<ul><li><b>Washington</b> says Canada's retaliation undermines the US car industry, which it treats as a national-security matter. It wants factories moved: a second order offers lower tariffs to carmakers that start building new US capacity by the end of 2027.</li>\n<li><b>Ottawa</b> says the tariffs are \"entirely unjustified\" and directly violate USMCA. Prime Minister Carney says Canada will \"not hesitate\" to act if they take effect.</li>\n<li><b>Carmakers</b> on both sides want certainty. Toyota and Honda are the most exposed: together they build over three-quarters of Canada's cars.</li>\n<li><b>Mexico</b> is negotiating separately. It wants its own car tariff cut to 15%, but left December's G20 summit without a deal.</li>\n<li><b>China</b> is the option Canada can point to. In January 2026 Ottawa agreed to let in 49,000 Chinese electric cars a year at a 6.1% tariff, while China cut duties on Canadian farm goods.</li></ul>\n<h3>4. Who has leverage?</h3>\n<p>Canada sends more than 70% of its exports to the US, so it has more to lose. But it is also the biggest export market for US-built cars and trucks, worth $16.9 billion from January to October. Compare Hormuz in Week 1: when both sides depend on the same route, each can hurt the other, and neither can do it for free.</p>\n<h3>5. What to watch</h3>\n<ul><li><b>The notice</b> that sets the start date.</li>\n<li><b>Canada's reply.</b> Ontario's premier wants a matching 35%.</li>\n<li><b>Congress.</b> Democrats won control in November and have pledged to overturn the tariffs.</li>\n<li><b>A deal.</b> Trump says \"we'll probably make\" one.</li></ul>",
+ "keyFacts": [
+  "<b>25% to 35%:</b> the new US tariff on Canadian cars. For USMCA-qualifying cars it applies only to non-US content.",
+  "<b>Southern Ontario</b> holds Canada's car plants, and <b>Windsor–Detroit</b> is their main door to the US.",
+  "<b>Over 75%</b> of cars built in Canada are made by Toyota and Honda, not by the Detroit companies."
+ ],
+ "whyItMatters": "<p>Here is the arithmetic a sourcing team would do. Most Japanese, Korean and EU cars paid a <b>15%</b> total US tariff under their own deals, according to a May 2026 US congressional report. At 35% on non-US content, a Canadian car needs <b>about 57% US content</b> to match that. At the typical 50%, it pays 17.5%, more than a car shipped across an ocean. So the tariff rewards raising US content, not only moving the final assembly line. An engine is the clearest case: a $1,000 qualifying engine with 40% US content goes from $0 to $210 in duty. If you buy from Canada, ask for the US content share as well as the origin certificate.</p>",
+ "news": [
+  {
+   "date": "2027-01-02",
+   "title": "The parts exemption goes too, and the start date is still open",
+   "summary": "The Hub reports that the order ends the full exemption for core Canadian parts that meet USMCA rules, mainly affecting finished engines from GM and Ford. No Federal Register notice had appeared by Friday, so the 25% rate still applied.",
+   "source": "The Hub",
+   "url": "https://thehub.ca/2027/01/02/trump-raises-tariff-on-canadian-built-vehicles-to-35-ends-auto-parts-exemption/"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China extends its tariff relief for Canadian food to the end of 2028",
+   "summary": "On the same day as the US order, China's finance ministry said it would keep suspending extra duties on Canadian goods including rapeseed meal, peas, lobster, crab and pork for two more years. Beijing said it wants to promote stable trade ties with Canada.",
+   "source": "The Standard (Reuters)",
+   "url": "https://www.thestandard.com.hk/finance/article/352762/China-extends-tariff-suspensions-on-Canadian-farm-seafood-goods-through-2028"
+  }
+ ],
+ "readMore": [
+  {
+   "title": "Why the Canada car tariff is a major escalation",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+   "source": "Al Jazeera"
+  },
+  {
+   "title": "Fact sheet: increasing tariffs on Canadian vehicles and core parts",
+   "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts",
+   "source": "White House"
+  },
+  {
+   "title": "Section 232 automotive tariffs: issues for Congress",
+   "url": "https://www.everycrsreport.com/reports/IN12545.html",
+   "source": "Congressional Research Service"
+  },
+  {
+   "title": "US–Canada trade talks collapse (August 2026)",
+   "url": "https://npr.org/2026/08/22/nx-s1-5941584/us-canada-tariffs",
+   "source": "NPR"
+  },
+  {
+   "title": "A new US–Canada bridge opens in Detroit",
+   "url": "https://fortune.com/2026/07/27/u-s-canada-bridge-opens-to-traffic-in-detroit-amid-trump-tariffs-strain/",
+   "source": "AP via Fortune"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "A truck in downtown Detroit is heading for the car plant in Windsor, Canada. In which general direction does Windsor lie?",
+   "options": [
+    "North",
+    "West",
+    "South",
+    "Northwest"
+   ],
+   "answer": 2,
+   "explanation": "Canada is usually north of the US, but here the Detroit River bends so that Windsor lies just south of downtown Detroit.",
+   "lo": "LO3",
+   "concept": "Windsor–Detroit crossing",
+   "tag": "North America · map"
+  },
+  {
+   "id": "q2",
+   "q": "A USMCA-qualifying car built in Ontario is worth $40,000, and half of that is US content. What is the US tariff bill at the new 35% rate?",
+   "options": [
+    "$7,000",
+    "$14,000",
+    "$5,000",
+    "$10,000"
+   ],
+   "answer": 0,
+   "explanation": "The tariff applies only to the $20,000 of non-US content, and 35% of that is $7,000. At the old 25% rate it was $5,000.",
+   "lo": "LO3",
+   "concept": "Non-US content tariff",
+   "tag": "North America · cause and effect"
+  },
+  {
+   "id": "q3",
+   "q": "What does the order change for core Canadian car parts that meet USMCA rules?",
+   "options": [
+    "They are banned from the US",
+    "They go from duty-free to paying 35% on their non-US content",
+    "They drop from 25% to zero",
+    "Nothing, because the order covers only finished cars"
+   ],
+   "answer": 1,
+   "explanation": "Qualifying parts had been exempt since the parts tariff began in May 2025. The order ends that exemption, so engines and other core parts will pay on their non-US share.",
+   "lo": "LO3",
+   "concept": "USMCA parts exemption",
+   "tag": "North America · current events"
+  },
+  {
+   "id": "q4",
+   "q": "Which statement matches the Canadian government's position on the new tariff?",
+   "options": [
+    "It is justified on national-security grounds",
+    "It is acceptable if Mexico pays the same rate",
+    "It will lead Canada to leave USMCA at once",
+    "It is unjustified and violates US obligations under USMCA"
+   ],
+   "answer": 3,
+   "explanation": "Carney called it \"entirely unjustified\" and said it directly violates US obligations under the pact. The national-security argument is Washington's.",
+   "lo": "LO3",
+   "concept": "US–Canada tariff positions",
+   "tag": "North America · who wants what"
+  },
+  {
+   "id": "q5",
+   "q": "Review: higher energy prices are one reason US inflation rose in 2026. Which two countries face each other across the narrowest part of the Strait of Hormuz?",
+   "options": [
+    "Saudi Arabia and Qatar",
+    "Iran and Oman",
+    "Yemen and Djibouti",
+    "Iraq and Kuwait"
+   ],
+   "answer": 1,
+   "explanation": "Iran is on the north side, and Oman's Musandam Peninsula is on the south. Yemen and Djibouti face each other across Bab-el-Mandeb.",
+   "lo": "REV",
+   "concept": "Strait of Hormuz location",
+   "tag": "Review · baseline · map"
+  }
+ ]
+}
